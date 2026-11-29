@@ -32,7 +32,7 @@ def build(d):
          "exten => in,1,NoOp(Входящий ${CALLERID(num)})",
          " same => n,Set(TRIES=0)",
          # 20 секунд звенит у диспетчеров; никто не взял — приветствие «оставайтесь на линии», музыка, звонок продолжается
-         " same => n,Dial(%s,20)" % dial,
+         " same => n,Dial(%s,%d)" % (dial, int(d.get("ring") or 15)),
          " same => n,Answer()",
          " same => n,Playback(custom/pegas_wait_ru)",
          " same => n,Playback(custom/pegas_wait_kk)",
