@@ -45,6 +45,18 @@ def build(d):
          " same => n(bye),Playback(custom/pegas_sorry_ru)",
          " same => n,Playback(custom/pegas_sorry_kk)",
          " same => n,Hangup()", ""]
+    # исходящий из Jolda («Перезвонить», звонок клиенту/водителю): по очереди через симки GoIP.
+    # Список и префиксы линий — из Jolda (rules.telOut), менять можно без консоли
+    out = d.get("out") or [{"u": "goip3", "p": "3"}] + [{"u": "goip%d" % i, "p": ""} for i in (4, 1, 2, 5, 6, 7, 8)]
+    e += ["[from-disp]",
+          "exten => _[+0-9].,1,Set(N=${FILTER(0-9,${EXTEN})})",
+          " same => n,ExecIf($[${LEN(${N})} = 10]?Set(N=8${N}))",
+          " same => n,ExecIf($[${LEN(${N})} = 11 & \"${N:0:1}\" = \"7\"]?Set(N=8${N:1}))"]
+    for o in out:
+        e += [" same => n,Dial(PJSIP/%s${N}@%s,60)" % (o.get("p") or "", o["u"]),
+              # дальше пробуем следующую симку, только если эта линия недоступна
+              " same => n,GotoIf($[\"${DIALSTATUS}\" != \"CHANUNAVAIL\" & \"${DIALSTATUS}\" != \"CONGESTION\"]?end)"]
+    e += [" same => n(end),Hangup()", ""]
     return "\n".join(p) + "\n", "\n".join(e) + "\n"
 
 
