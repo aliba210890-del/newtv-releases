@@ -14,7 +14,7 @@ APT="apt-get -o Acquire::ForceIPv4=true -o Acquire::Retries=3"
 $APT update -qq || echo "предупреждение: одно из хранилищ Ubuntu недоступно, продолжаю"
 $APT install -y -qq asterisk python3 curl iptables >/dev/null
 $APT install -y -qq ffmpeg python3-pip >/dev/null
-python3 -m pip install -q edge-tts --break-system-packages 2>/dev/null || python3 -m pip install -q edge-tts
+python3 -m pip install -q -U edge-tts gTTS --break-system-packages 2>/dev/null || python3 -m pip install -q -U edge-tts gTTS
 IP=$(curl -4 -fsS https://api.ipify.org 2>/dev/null || hostname -I | cut -d" " -f1)
 echo "IP сервера: $IP"
 
@@ -70,6 +70,7 @@ systemctl restart asterisk
 sleep 4
 JCONF=/etc/jolda-tel.conf python3 /opt/jolda-sip/sync.py --once
 systemctl enable --now jolda-sync jolda-autocall >/dev/null
+systemctl restart jolda-sync jolda-autocall
 
 # если на сервере есть брандмауэр ufw — открыть SIP и голос
 if command -v ufw >/dev/null && ufw status | grep -q active; then ufw allow 5060/udp >/dev/null; ufw allow 10000:20000/udp >/dev/null; fi

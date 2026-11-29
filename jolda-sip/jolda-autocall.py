@@ -51,21 +51,41 @@ def dial_number(phone):
 
 
 def voice(job):
-    """Озвучка на этом сервере (Казахстан): голос Svetlana/Aigul через edge-tts, затем wav 8 кГц для телефонной линии."""
+    """Озвучка на этом сервере: голос Svetlana/Aigul через edge-tts (до 5 попыток — сервис Microsoft иногда отказывает),
+    если не вышло — голос Google (gTTS). Затем звук под телефонную линию: медленнее, громче, без низкого бубнения."""
     if not job.get("text"):
         return None
     import subprocess, tempfile
     v = "kk-KZ-AigulNeural" if job.get("lang") == "kk" else "ru-RU-SvetlanaNeural"
     with tempfile.TemporaryDirectory() as d:
         mp3, wav = os.path.join(d, "a.mp3"), os.path.join(d, "a.wav")
+        ok = False
+        for i in range(5):
+            try:
+                subprocess.run(["python3", "-m", "edge_tts", "--voice", v, "--rate=-15%", "--text", job["text"], "--write-media", mp3],
+                               check=True, capture_output=True, timeout=30)
+                ok = os.path.getsize(mp3) > 1000
+                if ok:
+                    break
+            except Exception as e:
+                print("озвучка Microsoft, попытка %d не вышла" % (i + 1), flush=True)
+            time.sleep(1.5)
+        if not ok:
+            try:
+                from gtts import gTTS
+                gTTS(job["text"], lang="kk" if job.get("lang") == "kk" else "ru", slow=False).save(mp3)
+                ok = os.path.getsize(mp3) > 1000
+                print("озвучка Google", flush=True)
+            except Exception as e:
+                print("озвучка Google не вышла:", e, flush=True)
+        if not ok:
+            return None
         try:
-            subprocess.run(["python3", "-m", "edge_tts", "--voice", v, "--rate=-15%", "--text", job["text"], "--write-media", mp3],
-                           check=True, capture_output=True, timeout=40)
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", mp3, "-af", "adelay=400,highpass=f=250,lowpass=f=3400,acompressor=threshold=-24dB:ratio=4:attack=5:release=80,loudnorm=I=-11:TP=-1.5:LRA=7,apad=pad_dur=0.6", "-ar", "8000", "-ac", "1", "-sample_fmt", "s16", wav],
                            check=True, capture_output=True, timeout=40)
             return open(wav, "rb").read()
         except Exception as e:
-            print("озвучка на сервере не вышла:", e, flush=True)
+            print("перевод звука не вышел:", e, flush=True)
             return None
 
 
