@@ -62,7 +62,7 @@ def voice(job):
         ok = False
         for i in range(8):
             try:
-                subprocess.run(["python3", "-m", "edge_tts", "--voice", v, "--rate=+0%", "--text", job["text"], "--write-media", mp3],
+                subprocess.run(["python3", "-m", "edge_tts", "--voice", v, "--rate=+10%", "--text", job["text"], "--write-media", mp3],
                                check=True, capture_output=True, timeout=30)
                 ok = os.path.getsize(mp3) > 1000
                 if ok:
@@ -73,7 +73,7 @@ def voice(job):
         if not ok:
             return None
         try:
-            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", mp3, "-af", "adelay=300,volume=1.6,alimiter=limit=0.9,apad=pad_dur=0.5", "-ar", "8000", "-ac", "1", "-sample_fmt", "s16", wav],
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", mp3, "-af", "adelay=300,volume=2.2,alimiter=limit=0.95,apad=pad_dur=0.5", "-ar", "8000", "-ac", "1", "-sample_fmt", "s16", wav],
                            check=True, capture_output=True, timeout=40)
             return open(wav, "rb").read()
         except Exception as e:
