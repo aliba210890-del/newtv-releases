@@ -13,6 +13,7 @@ export DEBIAN_FRONTEND=noninteractive
 APT="apt-get -o Acquire::ForceIPv4=true -o Acquire::Retries=3"
 $APT update -qq || echo "предупреждение: одно из хранилищ Ubuntu недоступно, продолжаю"
 $APT install -y -qq asterisk python3 curl iptables >/dev/null
+$APT install -y -qq asterisk-moh-opsound-wav >/dev/null 2>&1 || true
 $APT install -y -qq ffmpeg python3-pip >/dev/null
 python3 -m pip install -q -U edge-tts gTTS --break-system-packages 2>/dev/null || python3 -m pip install -q -U edge-tts gTTS
 IP=$(curl -4 -fsS https://api.ipify.org 2>/dev/null || hostname -I | cut -d" " -f1)
@@ -35,6 +36,8 @@ for f in sync.py jolda-autocall.py; do curl -fsSL -o "/opt/jolda-sip/$f" "$S/$f"
 printf 'KEY=%s\nURL=https://joldataxi.kz\n' "$KEY" > /etc/jolda-tel.conf
 chown asterisk /etc/jolda-tel.conf && chmod 600 /etc/jolda-tel.conf
 mkdir -p /var/lib/asterisk/sounds/jolda && chown -R asterisk: /var/lib/asterisk/sounds/jolda
+# голос «оставайтесь на линии» (рус./каз.), когда все диспетчеры заняты
+for d in /usr/share/asterisk/sounds/custom /var/lib/asterisk/sounds/custom; do mkdir -p "$d"; for n in wait hold sorry; do for l in ru kk; do curl -fsSL -o "$d/pegas_${n}_${l}.wav" "$S/sounds/pegas_${n}_${l}.wav" || true; done; done; done
 
 # порт 8088 (вход для Caddy) — только изнутри сервера и из docker, снаружи закрыт; правило ставится при каждом запуске
 cat > /etc/systemd/system/jolda-sip-fw.service <<'EOF'

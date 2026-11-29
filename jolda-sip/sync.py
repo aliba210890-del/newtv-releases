@@ -30,7 +30,21 @@ def build(d):
     e = ["; создано sync.py из Jolda", "[from-goip]",
          "exten => _X.,1,Goto(in,1)", "exten => s,1,Goto(in,1)",
          "exten => in,1,NoOp(Входящий ${CALLERID(num)})",
-         " same => n,Dial(%s,40)" % dial, " same => n,Hangup()", ""]
+         " same => n,Set(TRIES=0)",
+         # 20 секунд звенит у диспетчеров; никто не взял — приветствие «оставайтесь на линии», музыка, звонок продолжается
+         " same => n,Dial(%s,20)" % dial,
+         " same => n,Answer()",
+         " same => n,Playback(custom/pegas_wait_ru)",
+         " same => n,Playback(custom/pegas_wait_kk)",
+         " same => n(loop),Dial(%s,35,m)" % dial,
+         " same => n,Set(TRIES=$[${TRIES} + 1])",
+         " same => n,GotoIf($[${TRIES} >= 8]?bye)",
+         " same => n,Playback(custom/pegas_hold_ru)",
+         " same => n,Playback(custom/pegas_hold_kk)",
+         " same => n,Goto(loop)",
+         " same => n(bye),Playback(custom/pegas_sorry_ru)",
+         " same => n,Playback(custom/pegas_sorry_kk)",
+         " same => n,Hangup()", ""]
     return "\n".join(p) + "\n", "\n".join(e) + "\n"
 
 
