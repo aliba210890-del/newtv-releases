@@ -59,9 +59,9 @@ def voice(job):
     with tempfile.TemporaryDirectory() as d:
         mp3, wav = os.path.join(d, "a.mp3"), os.path.join(d, "a.wav")
         try:
-            subprocess.run(["python3", "-m", "edge_tts", "--voice", v, "--rate=-5%", "--text", job["text"], "--write-media", mp3],
+            subprocess.run(["python3", "-m", "edge_tts", "--voice", v, "--rate=-15%", "--text", job["text"], "--write-media", mp3],
                            check=True, capture_output=True, timeout=40)
-            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", mp3, "-ar", "8000", "-ac", "1", "-sample_fmt", "s16", wav],
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", mp3, "-af", "adelay=400,highpass=f=250,lowpass=f=3400,acompressor=threshold=-24dB:ratio=4:attack=5:release=80,loudnorm=I=-11:TP=-1.5:LRA=7,apad=pad_dur=0.6", "-ar", "8000", "-ac", "1", "-sample_fmt", "s16", wav],
                            check=True, capture_output=True, timeout=40)
             return open(wav, "rb").read()
         except Exception as e:
