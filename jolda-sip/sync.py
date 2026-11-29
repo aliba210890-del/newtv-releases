@@ -44,6 +44,10 @@ def write_if_changed(path, text):
     with open(tmp, "w", encoding="utf-8") as f:
         f.write(text)
     os.chmod(tmp, 0o640)
+    try:  # Asterisk работает от пользователя asterisk — файл должен быть его, иначе линии не видны (401)
+        import shutil; shutil.chown(tmp, "asterisk", "asterisk")
+    except Exception:
+        pass
     os.replace(tmp, path)
     return True
 
