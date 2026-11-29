@@ -26,6 +26,8 @@ sed -i "s/__PUBLIC_IP__/$IP/g" pjsip.conf
 touch pjsip_jolda.conf extensions_jolda.conf
 # старый драйвер chan_sip мешает WebSocket — не загружаем
 grep -q '^noload => chan_sip.so' modules.conf || echo 'noload => chan_sip.so' >> modules.conf
+# noload не всегда срабатывает (chan_sip перехватывает WebSocket диспетчеров → «Wrong password») — убираем файл модуля
+for m in $(find /usr/lib -name chan_sip.so 2>/dev/null); do mv "$m" /root/chan_sip.so.off; done
 chown -R asterisk: /etc/asterisk
 
 mkdir -p /opt/jolda-sip
