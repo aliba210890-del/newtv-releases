@@ -41,7 +41,8 @@ def build(d):
          " same => n,Answer()",
          " same => n,Playback(%s)" % snd("wait_ru"),
          " same => n,Playback(%s)" % snd("wait_kk"),
-         " same => n(loop),Dial(%s,35,m)" % dial,
+         # пока ждут — вместо музыки реклама приложения (класс ожидания jolda), звонок у диспетчеров продолжается
+         " same => n(loop),Dial(%s,35,m(%s))" % (dial, moh_class()),
          " same => n,Set(TRIES=$[${TRIES} + 1])",
          " same => n,GotoIf($[${TRIES} >= 8]?bye)",
          " same => n,Playback(%s)" % snd("hold_ru"),
@@ -137,6 +138,29 @@ def snd(name):
     return "custom/jolda_" + name if os.path.exists(os.path.join(SND, "jolda_%s.wav" % name)) else "custom/pegas_" + name
 
 
+MOH = "/var/lib/asterisk/moh-jolda"
+
+
+def moh_class():
+    return "jolda" if os.path.exists(os.path.join(MOH, "1_ad_ru.wav")) else "default"
+
+
+def moh_setup():
+    """Реклама на ожидании: копии jolda_ad_ru/kk в отдельную папку и класс [jolda] в musiconhold.conf."""
+    import shutil
+    ok = False
+    os.makedirs(MOH, exist_ok=True)
+    for i, n in enumerate(("ad_ru", "ad_kk"), 1):
+        src = os.path.join(SND, "jolda_%s.wav" % n)
+        dst = os.path.join(MOH, "%d_%s.wav" % (i, n))
+        if os.path.exists(src):
+            if not os.path.exists(dst) or open(src, "rb").read() != open(dst, "rb").read():
+                shutil.copyfile(src, dst); ok = True
+    conf = "; создано sync.py\n[default]\nmode=files\ndirectory=moh\n\n[jolda]\nmode=files\ndirectory=%s\nsort=alpha\n" % MOH
+    if write_if_changed(os.path.join(ETC, "musiconhold.conf"), conf) or ok:
+        subprocess.run(["asterisk", "-rx", "moh reload"], capture_output=True)
+
+
 def once(c):
     r = urllib.request.Request(c["URL"].rstrip("/") + "/api/tel/lines", headers={"x-tel-key": c["KEY"], "user-agent": "jolda-sip/1"})
     d = json.loads(urllib.request.urlopen(r, timeout=30).read().decode())
@@ -144,6 +168,10 @@ def once(c):
         voices(d.get("say"))
     except Exception as e:
         print("озвучка:", e, flush=True)
+    try:
+        moh_setup()
+    except Exception as e:
+        print("реклама на ожидании:", e, flush=True)
     pj, ex = build(d)
     a = write_if_changed(os.path.join(ETC, "pjsip_jolda.conf"), pj)
     b = write_if_changed(os.path.join(ETC, "extensions_jolda.conf"), ex)
