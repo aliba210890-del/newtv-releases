@@ -32,12 +32,14 @@ for m in $(find /usr/lib -name chan_sip.so 2>/dev/null); do mv "$m" /root/chan_s
 chown -R asterisk: /etc/asterisk
 
 mkdir -p /opt/jolda-sip
-for f in sync.py jolda-autocall.py; do curl -fsSL -o "/opt/jolda-sip/$f" "$S/$f"; done
+for f in sync.py jolda-autocall.py jolda-status.py; do curl -fsSL -o "/opt/jolda-sip/$f" "$S/$f"; done
+chmod 755 /opt/jolda-sip/jolda-status.py
 printf 'KEY=%s\nURL=https://joldataxi.kz\n' "$KEY" > /etc/jolda-tel.conf
 chown asterisk /etc/jolda-tel.conf && chmod 600 /etc/jolda-tel.conf
 mkdir -p /var/lib/asterisk/sounds/jolda && chown -R asterisk: /var/lib/asterisk/sounds/jolda
 # голос «оставайтесь на линии» (рус./каз.), когда все диспетчеры заняты
 for d in /usr/share/asterisk/sounds/custom /var/lib/asterisk/sounds/custom; do mkdir -p "$d"; for n in wait hold sorry; do for l in ru kk; do curl -fsSL -o "$d/pegas_${n}_${l}.wav" "$S/sounds/pegas_${n}_${l}.wav" || true; done; done; done
+chown -R asterisk /var/lib/asterisk/sounds/custom 2>/dev/null || true
 
 # порт 8088 (вход для Caddy) — только изнутри сервера и из docker, снаружи закрыт; правило ставится при каждом запуске
 cat > /etc/systemd/system/jolda-sip-fw.service <<'EOF'

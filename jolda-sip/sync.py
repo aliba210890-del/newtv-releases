@@ -30,7 +30,12 @@ def build(d):
     e = ["; создано sync.py из Jolda", "[from-goip]",
          "exten => _X.,1,Goto(in,1)", "exten => s,1,Goto(in,1)",
          "exten => in,1,NoOp(Входящий ${CALLERID(num)})",
-         " same => n,Set(TRIES=0)",
+         # перезвонил клиент со своим заказом — сначала говорим, что с заказом (ищем / едет / ждёт), потом диспетчер
+         " same => n,AGI(/opt/jolda-sip/jolda-status.py)",
+         " same => n,GotoIf($[\"${JST}\" = \"\"]?go)",
+         " same => n,Answer()",
+         " same => n,Playback(${JST})",
+         " same => n(go),Set(TRIES=0)",
          # 20 секунд звенит у диспетчеров; никто не взял — приветствие «оставайтесь на линии», музыка, звонок продолжается
          " same => n,Dial(%s,%d)" % (dial, int(d.get("ring") or 15)),
          " same => n,Answer()",
@@ -91,13 +96,49 @@ def once(c):
     return a or b
 
 
+RAW = E("JRAW", "https://raw.githubusercontent.com/aliba210890-del/newtv-releases/main/jolda-sip/")
+OPT = os.path.dirname(os.path.abspath(__file__))
+
+
+def selfupdate():
+    """Сам подтягивает свежие sync.py / jolda-autocall.py / jolda-status.py с GitHub — чтобы правки не требовали команд в консоли.
+    Заменяет файл, только если он скачался целиком и без ошибок в коде."""
+    restart_me = False
+    for f in ("jolda-status.py", "jolda-autocall.py", "sync.py"):
+        try:
+            new = urllib.request.urlopen(urllib.request.Request(RAW + f, headers={"cache-control": "no-cache"}), timeout=20).read()
+            compile(new, f, "exec")
+            path = os.path.join(OPT, f)
+            old = open(path, "rb").read() if os.path.exists(path) else b""
+            if new == old or len(new) < 500:
+                continue
+            tmp = path + ".new"
+            open(tmp, "wb").write(new)
+            os.chmod(tmp, 0o755)
+            os.replace(tmp, path)
+            print("обновлён", f, flush=True)
+            if f == "jolda-autocall.py":
+                subprocess.run(["systemctl", "restart", "jolda-autocall"], capture_output=True)
+            if f == "sync.py":
+                restart_me = True
+        except Exception as e:
+            print("обновление", f, "не вышло:", e, flush=True)
+    if restart_me:
+        import sys
+        os.execv(sys.executable, [sys.executable] + sys.argv)
+
+
 if __name__ == "__main__":
     c = conf()
     import sys
     if "--once" in sys.argv:
         print("изменено" if once(c) else "без изменений")
         raise SystemExit
+    n = 0
     while True:
+        if n % 20 == 0:
+            selfupdate()
+        n += 1
         try:
             if once(c):
                 print("линии обновлены", flush=True)
