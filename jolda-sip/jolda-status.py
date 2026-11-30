@@ -39,7 +39,7 @@ def tts(text, voice, out):
     for _ in range(3):
         try:
             subprocess.run(["python3", "-m", "edge_tts", "--voice", voice, "--rate=+10%", "--text", text, "--write-media", out],
-                           check=True, capture_output=True, timeout=12)
+                           stdin=subprocess.DEVNULL, check=True, capture_output=True, timeout=12)
             if os.path.getsize(out) > 1000:
                 return True
         except Exception:
@@ -71,13 +71,13 @@ def main():
                     parts.append(os.path.join(t, "%d.mp3" % i))
             if not parts:
                 return setvar("")
-            args = ["ffmpeg", "-y", "-loglevel", "error"]
+            args = ["ffmpeg", "-nostdin", "-y", "-loglevel", "error"]
             for p in parts:
                 args += ["-i", p]
             flt = "".join("[%d:a]" % i for i in range(len(parts))) + "concat=n=%d:v=0:a=1,volume=2.0,alimiter=limit=0.95,apad=pad_dur=0.4" % len(parts)
             try:
                 subprocess.run(args + ["-filter_complex", flt, "-ar", "8000", "-ac", "1", "-sample_fmt", "s16", wav + ".tmp.wav"],
-                               check=True, capture_output=True, timeout=15)
+                               stdin=subprocess.DEVNULL, check=True, capture_output=True, timeout=15)
                 os.replace(wav + ".tmp.wav", wav)
             except Exception:
                 return setvar("")

@@ -110,7 +110,7 @@ def voices(say):
             ok = False
             for _ in range(4):
                 try:
-                    subprocess.run(["python3", "-m", "edge_tts", "--voice", v, "--rate=+10%", "--text", text, "--write-media", mp3], check=True, capture_output=True, timeout=30)
+                    subprocess.run(["python3", "-m", "edge_tts", "--voice", v, "--rate=+10%", "--text", text, "--write-media", mp3], stdin=subprocess.DEVNULL, check=True, capture_output=True, timeout=30)
                     ok = os.path.getsize(mp3) > 1000
                     if ok:
                         break
@@ -120,7 +120,7 @@ def voices(say):
                 print("озвучка", name, "не вышла", flush=True)
                 continue
             try:
-                subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", mp3, "-af", "adelay=200,volume=2.0,alimiter=limit=0.95", "-ar", "8000", "-ac", "1", "-sample_fmt", "s16", wav + ".tmp.wav"], check=True, capture_output=True, timeout=40)
+                subprocess.run(["ffmpeg", "-nostdin", "-y", "-loglevel", "error", "-i", mp3, "-af", "adelay=200,volume=2.0,alimiter=limit=0.95", "-ar", "8000", "-ac", "1", "-sample_fmt", "s16", wav + ".tmp.wav"], stdin=subprocess.DEVNULL, check=True, capture_output=True, timeout=40)
                 os.replace(wav + ".tmp.wav", wav)
                 open(tag, "w").write(h)
                 try:
