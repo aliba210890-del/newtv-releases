@@ -60,16 +60,16 @@ def voice(job):
     with tempfile.TemporaryDirectory() as d:
         mp3, wav = os.path.join(d, "a.mp3"), os.path.join(d, "a.wav")
         ok = False
-        for i in range(8):
+        for i in range(3):  # быстрее: звонок должен успеть, пока клиент не сел в машину
             try:
                 subprocess.run(["python3", "-m", "edge_tts", "--voice", v, "--rate=+10%", "--text", job["text"], "--write-media", mp3],
-                               stdin=subprocess.DEVNULL, check=True, capture_output=True, timeout=30)
+                               stdin=subprocess.DEVNULL, check=True, capture_output=True, timeout=12)
                 ok = os.path.getsize(mp3) > 1000
                 if ok:
                     break
             except Exception as e:
                 print("озвучка Microsoft, попытка %d не вышла" % (i + 1), flush=True)
-            time.sleep(1.5)
+            time.sleep(0.5)
         if not ok:
             return None
         try:
@@ -167,7 +167,7 @@ def main():
         except Exception as e:
             print("ошибка", e, flush=True)
             time.sleep(10)
-        time.sleep(3)
+        time.sleep(1.5)
 
 
 if __name__ == "__main__":
