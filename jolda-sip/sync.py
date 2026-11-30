@@ -39,16 +39,16 @@ def build(d):
          # 20 секунд звенит у диспетчеров; никто не взял — приветствие «оставайтесь на линии», музыка, звонок продолжается
          " same => n,Dial(%s,%d)" % (dial, int(d.get("ring") or 15)),
          " same => n,Answer()",
-         " same => n,Playback(custom/pegas_wait_ru)",
-         " same => n,Playback(custom/pegas_wait_kk)",
+         " same => n,Playback(%s)" % snd("wait_ru"),
+         " same => n,Playback(%s)" % snd("wait_kk"),
          " same => n(loop),Dial(%s,35,m)" % dial,
          " same => n,Set(TRIES=$[${TRIES} + 1])",
          " same => n,GotoIf($[${TRIES} >= 8]?bye)",
-         " same => n,Playback(custom/pegas_hold_ru)",
-         " same => n,Playback(custom/pegas_hold_kk)",
+         " same => n,Playback(%s)" % snd("hold_ru"),
+         " same => n,Playback(%s)" % snd("hold_kk"),
          " same => n,Goto(loop)",
-         " same => n(bye),Playback(custom/pegas_sorry_ru)",
-         " same => n,Playback(custom/pegas_sorry_kk)",
+         " same => n(bye),Playback(%s)" % snd("sorry_ru"),
+         " same => n,Playback(%s)" % snd("sorry_kk"),
          " same => n,Hangup()", ""]
     # исходящий из Jolda («Перезвонить», звонок клиенту/водителю): по очереди через симки GoIP.
     # Список и префиксы линий — из Jolda (rules.telOut), менять можно без консоли
@@ -83,9 +83,67 @@ def write_if_changed(path, text):
     return True
 
 
+SND = "/var/lib/asterisk/sounds/custom"
+
+
+def voices(say):
+    """Тексты автоответчика приходят из Jolda (rules.telSay) — озвучиваем здесь edge-tts, только когда текст изменился.
+    Файлы jolda_<имя>.wav; пока новый файл не готов, играет старый pegas_<имя>.wav."""
+    import hashlib, tempfile
+    if not isinstance(say, dict):
+        return
+    os.makedirs(SND, exist_ok=True)
+    for name, text in say.items():
+        if not text or not name.replace("_", "").isalnum():
+            continue
+        wav = os.path.join(SND, "jolda_%s.wav" % name)
+        tag = wav + ".txt"
+        h = hashlib.md5(text.encode()).hexdigest()
+        try:
+            if os.path.exists(wav) and open(tag).read() == h:
+                continue
+        except OSError:
+            pass
+        v = "kk-KZ-AigulNeural" if name.endswith("_kk") else "ru-RU-SvetlanaNeural"
+        with tempfile.TemporaryDirectory() as t:
+            mp3 = os.path.join(t, "a.mp3")
+            ok = False
+            for _ in range(4):
+                try:
+                    subprocess.run(["python3", "-m", "edge_tts", "--voice", v, "--rate=+10%", "--text", text, "--write-media", mp3], check=True, capture_output=True, timeout=30)
+                    ok = os.path.getsize(mp3) > 1000
+                    if ok:
+                        break
+                except Exception:
+                    time.sleep(2)
+            if not ok:
+                print("озвучка", name, "не вышла", flush=True)
+                continue
+            try:
+                subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", mp3, "-af", "adelay=200,volume=2.0,alimiter=limit=0.95", "-ar", "8000", "-ac", "1", "-sample_fmt", "s16", wav + ".tmp.wav"], check=True, capture_output=True, timeout=40)
+                os.replace(wav + ".tmp.wav", wav)
+                open(tag, "w").write(h)
+                try:
+                    import shutil; shutil.chown(wav, "asterisk", "asterisk")
+                except Exception:
+                    pass
+                print("озвучено", name, flush=True)
+            except Exception as e:
+                print("перевод звука", name, "не вышел:", e, flush=True)
+
+
+def snd(name):
+    """jolda_<имя>, если уже озвучен, иначе старый pegas_<имя>."""
+    return "custom/jolda_" + name if os.path.exists(os.path.join(SND, "jolda_%s.wav" % name)) else "custom/pegas_" + name
+
+
 def once(c):
     r = urllib.request.Request(c["URL"].rstrip("/") + "/api/tel/lines", headers={"x-tel-key": c["KEY"], "user-agent": "jolda-sip/1"})
     d = json.loads(urllib.request.urlopen(r, timeout=30).read().decode())
+    try:
+        voices(d.get("say"))
+    except Exception as e:
+        print("озвучка:", e, flush=True)
     pj, ex = build(d)
     a = write_if_changed(os.path.join(ETC, "pjsip_jolda.conf"), pj)
     b = write_if_changed(os.path.join(ETC, "extensions_jolda.conf"), ex)
