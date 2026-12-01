@@ -111,7 +111,7 @@ def voices(say):
             ok = False
             for _ in range(4):
                 try:
-                    subprocess.run(["python3", "-m", "edge_tts", "--voice", v, "--rate=+10%", "--text", text, "--write-media", mp3], stdin=subprocess.DEVNULL, check=True, capture_output=True, timeout=30)
+                    subprocess.run(["python3", "-m", "edge_tts", "--voice", v, "--rate=+15%", "--text", text, "--write-media", mp3], stdin=subprocess.DEVNULL, check=True, capture_output=True, timeout=30)
                     ok = os.path.getsize(mp3) > 1000
                     if ok:
                         break
