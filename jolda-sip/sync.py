@@ -72,6 +72,8 @@ def build(d):
               # дальше пробуем следующую симку, только если эта линия недоступна
               " same => n,GotoIf($[\"${DIALSTATUS}\" != \"CHANUNAVAIL\" & \"${DIALSTATUS}\" != \"CONGESTION\"]?end)"]
     e += [" same => n(end),Hangup()", ""]
+    # автодозвон: сообщение один раз (раньше звучало дважды и тратило время)
+    e += ["[jolda-autocall1]", "exten => s,1,Answer()", " same => n,Wait(1)", " same => n,Playback(${JFILE})", " same => n,Wait(1)", " same => n,Hangup()", ""]
     return "\n".join(p) + "\n", "\n".join(e) + "\n"
 
 
