@@ -22,6 +22,16 @@ DONE_DIR = AST + "/spool/asterisk/outgoing_done"
 TMP = AST + "/spool/asterisk/tmp-jolda"
 
 
+def ctx_name():
+    """Сообщение один раз (jolda-autocall1), если станция уже получила этот сценарий; иначе прежний (дважды) — звонки не ломаются."""
+    try:
+        import subprocess
+        o = subprocess.run(["asterisk", "-rx", "dialplan show jolda-autocall1"], capture_output=True, text=True, timeout=5).stdout
+        return "jolda-autocall1" if "jolda-autocall1" in o and "Playback" in o else "jolda-autocall"
+    except Exception:
+        return "jolda-autocall"
+
+
 def conf():
     c = {"URL": "https://joldataxi.kz", "LINE": "", "KEY": ""}
     with open(CONF, encoding="utf-8") as f:
@@ -92,10 +102,10 @@ def place_call(c, job, wav):
         "Channel: PJSIP/%s@%s\n"
         "CallerID: Jolda\n"
         "MaxRetries: 0\nWaitTime: 30\n"
-        "Context: jolda-autocall\nExtension: s\nPriority: 1\n"
+        "Context: %s\nExtension: s\nPriority: 1\n"
         "Setvar: JFILE=%s/%s\n"
         "Setvar: JID=%d\n"
-        "Archive: yes\n" % (num, c["LINE"], SOUNDS, name, job["id"])
+        "Archive: yes\n" % (num, c["LINE"], ctx_name(), SOUNDS, name, job["id"])
     )
     # файл пишем во временную папку и переносим целиком: Asterisk не должен прочитать его наполовину
     tmp = os.path.join(TMP, name + ".call")
