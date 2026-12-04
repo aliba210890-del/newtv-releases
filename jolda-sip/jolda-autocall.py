@@ -73,7 +73,7 @@ def voice(job):
         if not ok:
             return None
         try:
-            subprocess.run(["ffmpeg", "-nostdin", "-y", "-loglevel", "error", "-i", mp3, "-af", "adelay=300,volume=2.2,alimiter=limit=0.95,apad=pad_dur=0.5", "-ar", "8000", "-ac", "1", "-sample_fmt", "s16", wav],
+            subprocess.run(["ffmpeg", "-nostdin", "-y", "-loglevel", "error", "-i", mp3, "-af", "adelay=300,volume=3.5,alimiter=limit=0.95,apad=pad_dur=0.5", "-ar", "8000", "-ac", "1", "-sample_fmt", "s16", wav],
                            stdin=subprocess.DEVNULL, check=True, capture_output=True, timeout=40)
             return open(wav, "rb").read()
         except Exception as e:
@@ -91,7 +91,7 @@ def place_call(c, job, wav):
     body = (
         "Channel: PJSIP/%s@%s\n"
         "CallerID: Jolda\n"
-        "MaxRetries: 1\nRetryTime: 40\nWaitTime: 35\n"
+        "MaxRetries: 0\nWaitTime: 30\n"
         "Context: jolda-autocall\nExtension: s\nPriority: 1\n"
         "Setvar: JFILE=%s/%s\n"
         "Setvar: JID=%d\n"

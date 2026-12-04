@@ -36,21 +36,30 @@ def build(d):
          " same => n,Answer()",
          " same => n,Playback(${JST})",
          " same => n(go),Set(TRIES=0)",
+         " same => n,Set(T0=${EPOCH})",
          # 20 секунд звенит у диспетчеров; никто не взял — приветствие «оставайтесь на линии», музыка, звонок продолжается
          " same => n,Dial(%s,%d)" % (dial, int(d.get("ring") or 15)),
+         # диспетчер ответил и разговор закончился (даже если трубку первым положил диспетчер) — на этом всё, «все заняты» не говорим
+         " same => n,GotoIf($[\"${DIALSTATUS}\" = \"ANSWER\"]?fin)",
          " same => n,Answer()",
          " same => n,Playback(%s)" % snd("wait_ru"),
          " same => n,Playback(%s)" % snd("wait_kk"),
          # пока ждут — вместо музыки реклама приложения (класс ожидания jolda), звонок у диспетчеров продолжается
          " same => n(loop),Dial(%s,35,m(%s))" % (dial, moh_class()),
+         " same => n,GotoIf($[\"${DIALSTATUS}\" = \"ANSWER\"]?fin)",
          " same => n,Set(TRIES=$[${TRIES} + 1])",
-         " same => n,GotoIf($[${TRIES} >= 8]?bye)",
-         " same => n,Playback(%s)" % snd("hold_ru"),
+         # ждём не больше ~5 минут по часам, а не по числу кругов: когда все диспетчеры заняты на разговоре, Dial возвращается сразу
+         " same => n,GotoIf($[${EPOCH} - ${T0} > 300 | ${TRIES} >= 40]?bye)",
+         # линия диспетчера занята/недоступна (а не «не ответили 35 с»): играем рекламу вместо быстрого круга по объявлениям
+         " same => n,GotoIf($[\"${DIALSTATUS}\" = \"NOANSWER\"]?msg)",
+         " same => n,MusicOnHold(%s,12)" % moh_class(),
+         " same => n(msg),Playback(%s)" % snd("hold_ru"),
          " same => n,Playback(%s)" % snd("hold_kk"),
          " same => n,Goto(loop)",
          " same => n(bye),Playback(%s)" % snd("sorry_ru"),
          " same => n,Playback(%s)" % snd("sorry_kk"),
-         " same => n,Hangup()", ""]
+         " same => n,Hangup()",
+         " same => n(fin),Hangup()", ""]
     # исходящий из Jolda («Перезвонить», звонок клиенту/водителю): по очереди через симки GoIP.
     # Список и префиксы линий — из Jolda (rules.telOut), менять можно без консоли
     out = d.get("out") or [{"u": "goip3", "p": "3"}] + [{"u": "goip%d" % i, "p": ""} for i in (4, 1, 2, 5, 6, 7, 8)]
@@ -121,7 +130,7 @@ def voices(say):
                 print("озвучка", name, "не вышла", flush=True)
                 continue
             try:
-                subprocess.run(["ffmpeg", "-nostdin", "-y", "-loglevel", "error", "-i", mp3, "-af", "adelay=200,volume=2.0,alimiter=limit=0.95", "-ar", "8000", "-ac", "1", "-sample_fmt", "s16", wav + ".tmp.wav"], stdin=subprocess.DEVNULL, check=True, capture_output=True, timeout=40)
+                subprocess.run(["ffmpeg", "-nostdin", "-y", "-loglevel", "error", "-i", mp3, "-af", "adelay=200,volume=3.0,alimiter=limit=0.95", "-ar", "8000", "-ac", "1", "-sample_fmt", "s16", wav + ".tmp.wav"], stdin=subprocess.DEVNULL, check=True, capture_output=True, timeout=40)
                 os.replace(wav + ".tmp.wav", wav)
                 open(tag, "w").write(h)
                 try:
