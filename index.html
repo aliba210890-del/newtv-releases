@@ -85,6 +85,7 @@ a { color: inherit; }
 .hl { background: linear-gradient(90deg, var(--amber), var(--orange) 70%); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .avail { display: inline-flex; align-items: center; gap: .55rem; margin: 0 0 1.3rem; padding: .5rem .9rem; border-radius: 999px; background: rgba(34,197,94,.12); border: 1px solid rgba(34,197,94,.45); color: inherit; text-decoration: none; font-size: .95rem; font-weight: 600; line-height: 1.35; }
 .avail b { color: #FF9F1C; }
+.hero__free { margin: .9rem 0 0; font-size: .95rem; opacity: .85; }
 .avail__dot { width: .55rem; height: .55rem; border-radius: 50%; background: #22C55E; flex: none; box-shadow: 0 0 0 4px rgba(34,197,94,.25); }
 .hero__lead { color: var(--soft); font-size: clamp(1rem, .4vw + .95rem, 1.15rem); max-width: 34rem; margin: 0 0 1.6rem; }
 @media (min-width: 980px) { .hero__in { grid-template-columns: minmax(0,.85fr) minmax(0,1.2fr); gap: 1.5rem; } }
@@ -299,11 +300,12 @@ details.more[open] summary::after { transform: rotate(-135deg); }
       <div>
         <h1>Телевидение, <span class="hl">которое всегда</span> с вами</h1>
         <p class="hero__lead">Телеканалы 38 стран, кинозал и архив передач в собственном приложении New TV. Включили, выбрали и смотрите: просто для любого возраста.</p>
-        <a class="avail" href="https://play.google.com/store/apps/details?id=online.newtvglobal.app" target="_blank" rel="noopener"><span class="avail__dot" aria-hidden="true"></span>Теперь в Google Play и на Google TV · Fire TV Stick — через Downloader <b>5451207</b></a>
+        <a class="avail" href="https://play.google.com/store/apps/details?id=online.newtvglobal.app" target="_blank" rel="noopener"><span class="avail__dot" aria-hidden="true"></span>Уже в Google Play и на Google TV · в магазине Amazon Fire TV · Downloader <b>5451207</b></a>
         <div class="btnrow">
           <a class="btn btn--primary" href="#podklyuchenie">Смотреть бесплатно 24 часа</a>
           <a class="btn btn--ghost" href="#kanaly">Список каналов</a>
         </div>
+        <p class="hero__free">Первые 24 часа — бесплатно: без оплаты, без карты и без звонков. Одна кнопка на экране телевизора.</p>
       </div>
       <div class="devs" role="img" aria-label="Приложение New TV на телевизоре, планшете и телефоне">
         <div class="devs__tv"><div class="devs__bz"><video src="kinozal.mp4" poster="tv-kino-1600.webp" width="1280" height="720" autoplay muted loop playsinline preload="auto" aria-label="Кинозал New TV на телевизоре"></video></div><span class="devs__stand" aria-hidden="true"></span></div>
@@ -329,19 +331,19 @@ details.more[open] summary::after { transform: rotate(-135deg); }
         <p class="sec__sub">Три шага, и первые 24 часа бесплатно. Если что-то не получается, напишите нам: поможем на каждом этапе.</p>
       </div>
       <ol class="steps">
-        <li><h3>Установите приложение</h3><p><b>Android TV и Google TV:</b> найдите в магазине <a href="https://play.google.com/store/apps/details?id=online.newtvglobal.app" target="_blank" rel="noopener">New TV Player в Google Play</a> и нажмите «Установить».</p><p><b>Fire TV Stick и любые приставки:</b> откройте программу Downloader и введите код <span class="code">5451207</span>.</p><p>На телефоне или планшете Android — <a href="https://play.google.com/store/apps/details?id=online.newtvglobal.app" target="_blank" rel="noopener">New TV Player в Google Play</a> или newtvglobal.online/app.</p></li>
+        <li><h3>Установите приложение</h3><p><b>Android TV и Google TV:</b> найдите в магазине <a href="https://play.google.com/store/apps/details?id=online.newtvglobal.app" target="_blank" rel="noopener">New TV Player в Google Play</a> и нажмите «Установить».</p><p><b>Amazon Fire TV Stick:</b> найдите «New TV Player» в магазине Amazon на телевизоре и нажмите «Получить». Или через программу Downloader: код <span class="code">5451207</span>.</p><p><b>Любые другие приставки Android:</b> программа Downloader, код <span class="code">5451207</span>.</p><p>На телефоне или планшете Android — <a href="https://play.google.com/store/apps/details?id=online.newtvglobal.app" target="_blank" rel="noopener">New TV Player в Google Play</a> или newtvglobal.online/app.</p></li>
         <li><h3>Смотрите бесплатно 24 часа</h3><p>Откройте New TV и нажмите на пульте OK на кнопке «Смотреть бесплатно 24 часа». Каналы и кинозал включатся сразу, без звонков и заявок.</p><p>Поставили из Google Play? На экране будет QR-код: наведите на него камеру телефона и нажмите «Смотреть бесплатно 24 часа» на открывшейся странице — телевизор включится сам.</p></li>
         <li><h3>Оформите подписку</h3><p>Понравилось? Наведите телефон на QR-код на экране или нажмите <a href="/pay">«Оплатить»</a> и впишите код устройства (он в приложении: «Настройки» → «Код устройства»). После оплаты на телевизоре сразу появится «Подписка подключена».</p></li>
       </ol>
       <div class="devlist">
         <div>
           <h3><span class="dot" aria-hidden="true"></span>Работает сейчас</h3>
-          <ul><li>Android TV и Google TV — в Google Play</li><li>Amazon Fire TV Stick — через Downloader</li><li>Приставки: TV Box, TV Stick</li><li>Телефоны и планшеты Android — в Google Play</li></ul>
+          <ul><li>Android TV и Google TV — в Google Play</li><li>Amazon Fire TV Stick — в магазине Amazon или через Downloader</li><li>Приставки: TV Box, TV Stick</li><li>Телефоны и планшеты Android — в Google Play</li></ul>
         </div>
         <div class="soon">
           <h3><span class="dot" aria-hidden="true"></span>Скоро</h3>
-          <ul><li>Samsung</li><li>LG</li><li>iPhone и iPad</li><li>Apple TV и Mac</li></ul>
-          <p>Приложения для этих устройств уже проходят проверку в магазинах. <a href="#lead" data-need="q">Напишите нам</a> — сообщим, как только выйдут.</p>
+          <ul><li>Samsung</li><li>LG</li><li>Hisense и Toshiba</li><li>Philips</li><li>iPhone и iPad</li></ul>
+          <p>Для Samsung и LG приложение уже на проверке в магазинах, для остальных готовим. <a href="#lead" data-need="q">Напишите нам</a> — сообщим, как только выйдут.</p>
         </div>
       </div>
       <details class="more"><summary>Подробная инструкция по установке</summary>
