@@ -37,3 +37,11 @@ jobs:
           curl -s "https://newtvglobal.online/?v=$RANDOM" | grep -o "архив до 7 дней" | head -1 || echo "::warning::не нашёл новую фразу на сайте"
           curl -s "https://newtvglobal.online/activate?v=$RANDOM" | grep -c "Активация New TV" || { echo "::error::страница /activate не открылась"; exit 1; }
           curl -s -o /dev/null -w "pay: %{http_code}\n" "https://newtvglobal.online/pay"
+          echo "--- Доступ ИИ-ботов ---"
+          for ua in "OAI-SearchBot/1.0; +https://openai.com/searchbot" "ChatGPT-User/1.0" "GPTBot/1.1" "PerplexityBot/1.0" "ClaudeBot/1.0" "bingbot/2.0"; do
+            c=$(curl -s -o /dev/null -w "%{http_code}" -A "Mozilla/5.0 (compatible; $ua)" "https://newtvglobal.online/de/russisches-fernsehen-in-deutschland")
+            echo "$ua: $c"; [ "$c" = "200" ] || echo "::warning::бот $ua получил $c"
+          done
+          curl -s -o /dev/null -w "en: %{http_code}\n" "https://newtvglobal.online/en/russian-tv-abroad"
+          echo "--- IndexNow (Bing/Yandex) ---"
+          curl -s -o /dev/null -w "indexnow: %{http_code}\n" -H "Content-Type: application/json; charset=utf-8" https://api.indexnow.org/indexnow -d '{"host":"newtvglobal.online","key":"22bf7fcd7f634fcfa6ab00fb83c07021","keyLocation":"https://newtvglobal.online/22bf7fcd7f634fcfa6ab00fb83c07021.txt","urlList":["https://newtvglobal.online/","https://newtvglobal.online/de/russisches-fernsehen-in-deutschland","https://newtvglobal.online/en/russian-tv-abroad","https://newtvglobal.online/russkoe-tv-v-germanii","https://newtvglobal.online/russkoe-tv-v-evrope","https://newtvglobal.online/russkoe-tv-v-ssha","https://newtvglobal.online/tv-v-izraile","https://newtvglobal.online/llms.txt"]}'
