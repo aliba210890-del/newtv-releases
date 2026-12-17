@@ -1,5 +1,5 @@
 {
- "v": 12,
+ "v": 13,
  "cats": [
   "🔥 Новые хиты",
   "⭐ Хиты 2000-х",
@@ -215,8 +215,7 @@
    "a": "Қайрат Нұртас",
    "t": "Бара алмадым",
    "ids": [
-    "JXBQzpTiX7s",
-    "TGvIOaQSGPw"
+    "JXBQzpTiX7s"
    ]
   },
   {
@@ -288,7 +287,9 @@
    "a": "Қайрат Нұртас",
    "t": "Алматы туни",
    "ids": [
-    "3lLdY1KarP4"
+    "CJLbp70tpz0",
+    "63hajPOuqB0",
+    "K87DBnTZ3Ig"
    ]
   },
   {
@@ -934,7 +935,6 @@
    "a": "All Давай",
    "t": "Жаным",
    "ids": [
-    "Pd7K-Q5S67Y",
     "2RWKTXImCj0",
     "1i64-ueRHCU"
    ]
@@ -1011,8 +1011,7 @@
    "t": "Сен келерсің",
    "ids": [
     "otOkGaZR1D8",
-    "rtTgedTqDCw",
-    "3Bt-ke_5oqU"
+    "rtTgedTqDCw"
    ]
   },
   {
@@ -1413,7 +1412,9 @@
    "a": "Ерке Есмахан",
    "t": "АЛЛО You",
    "ids": [
-    "JVqF5xPOSGc"
+    "rVOMXCTjMrQ",
+    "WJwCGJAfWgs",
+    "Cf7qFtPfJkw"
    ]
   },
   {
@@ -2004,7 +2005,6 @@
    "a": "Алау",
    "t": "Қайрат Түнтеков",
    "ids": [
-    "KHecffnX3hg",
     "_ZPU0jo4trg",
     "a26X_KtZsbk"
    ]
@@ -2108,7 +2108,8 @@
    "a": "Бейбіт Қорған",
    "t": "Шоқ Қыздар",
    "ids": [
-    "nzjhUvWANdg"
+    "qsYWpIXcWC0",
+    "tpcao_v51OY"
    ]
   },
   {
@@ -4003,9 +4004,9 @@
    "a": "Игорь Николаев",
    "t": "ВЫПЬЕМ ЗА ЛЮБОВЬ",
    "ids": [
-    "qNfTKwyQfCs",
-    "DbNQv_68jog",
-    "Ha6MVokvWFE"
+    "1hkDrc_vEJk",
+    "nz4TtJsUU0U",
+    "Ned-g0QQAvk"
    ]
   },
   {
@@ -4210,8 +4211,7 @@
    "t": "серые глаза",
    "ids": [
     "UwFZchRaDhw",
-    "uKzEeCtwBik",
-    "C1qntkwe7SM"
+    "uKzEeCtwBik"
    ]
   },
   {
@@ -4624,7 +4624,6 @@
    "t": "Третье сентября",
    "ids": [
     "YqACtCLyAXk",
-    "xUjuviP60CU",
     "gGY817mFaoY"
    ]
   },
@@ -4973,7 +4972,9 @@
    "a": "Ирина Круг",
    "t": "Алексей Брянцев",
    "ids": [
-    "2vN6p-S9x6A"
+    "y2uTE00nr84",
+    "gdLgoormL7A",
+    "xgvNZBivcB8"
    ]
   },
   {
@@ -12109,8 +12110,7 @@
    "a": "Bon Jovi",
    "t": "THANK YOU FOR LOVING ME",
    "ids": [
-    "eDasI4SAugI",
-    "I7nA6l9ofW8"
+    "eDasI4SAugI"
    ]
   },
   {
@@ -12162,7 +12162,6 @@
    "t": "BED OF ROSES",
    "ids": [
     "9F0mAiipcwM",
-    "yscqyhRREQk",
     "v7tEW7Srat8"
    ]
   },
