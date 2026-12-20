@@ -4,3 +4,5 @@
 
 - promo/reviews/rev-spain.mp4 = promo/daily/2026-12-16-otzyv-germaniya.mp4 (ТВ на стене, цветы, розовая игрушка)
 - promo/daily/2026-12-18-otzyv-samsung-home.mp4 = видеоотзыв «HD и 4K» (rev-new3 на сайте), Samsung, полка HOME
+- promo/daily/2026-12-18-otzyv-kino.mp4 (22 с) = кусок promo/daily/2026-12-18-otzyv-gostinaya.mp4 (тот же ТВ на стене, та же заставка «Настоящее видео от нашего абонента», сверено кадрами 20.12) — kino на страницу/IG не ставить
+- 20.12 rev-spain в Instagram был вторым выходом otzyv-germaniya (в IG с 16.12) — копия IG от 20.12 (43 просмотра) удалена 20.12 ~10:50, в IG оставлена 16.12 (143); на FB осталась только копия 20.12
