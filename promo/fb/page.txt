@@ -14,3 +14,4 @@
 2026-12-19 | 2026-12-18-otzyv-samsung-home.mp4 | настоящий отзыв (Samsung, полка HOME), ~10:50 Берлин, Reels FB + Instagram (Business Suite). Сегодня Reels больше не ставить
 2026-12-20 | reviews/rev-spain.mp4 | настоящий отзыв абонента из Испании (ТВ Grundig на стене), 0:42, ~08:05 Берлин, Reels FB + Instagram (Business Suite). Сегодня Reels больше не ставить
 # 2026-12-20 10:41 (утренний запуск): Reels не публиковала — сегодня уже был (rev-spain, 08:05). Из Instagram удалена копия rev-spain от 20.12 (дубль otzyv-germaniya, IG 16.12 оставлен). Осталось неопубликованных отзывов: rev-germany, rev-latvia, rev-mexico, rev-swiss, rev-usa (перед публикацией — сверка кадров).
+# 2026-12-20 ~10:30 (внеочередной): к запуску IG-копия Reels 20.12 rev-spain уже была удалена кем-то (в IG 322 публикации, Reels 20.12 в Business Suite только FB, 245 просм.). Отзыв остался по одному разу: FB — 20.12, IG — 16.12 (1:13, 144 просм.). Ничего не удаляла.
