@@ -1,5 +1,5 @@
 {
-"checked": 1798058441,
+"checked": 1798107787,
 "id:@Brobaks": "UCXXz2YlSViz8kJImFSGfx4Q",
 "id:@FilmRiseMovies": "UC8IHAQMuiJdY6ALuhG7iU8Q",
 "id:@ParamountVault": "UCuVLD6cK7q-AjU7x6AhojBw",
@@ -43,7 +43,7 @@
 "title:Довженко-Центр": "Довженко-Центр / Dovzhenko Center",
 "title:Казахфильм": "Qazaqfilm / Казахфильм",
 "title:Укранимафильм": "Ukranimaua",
-"updated": 1798033753,
+"updated": 1798107756,
 "videos": {
 "UC0Z-Et8OTvedE_tcYXG5R7w": [
 {
@@ -2463,7 +2463,7 @@
 },
 {
 "blk": [],
-"desc": "Съемки проекта велись на территории Беларуси, России, Чехии, Польши, Франции, США, Израиля, Румынии и Украины.\n\"Свидетели\" - фильм Беларуси, Израиля, Польши, России, Франции и Чехии. \nСередина ХХ века, Восточная Европа. Фильм рассказывает историю Холокоста глазами невольных немых свидетелей тех событий. \n- Через историю женской обуви, которая начинается в витрине магазина и заканчивается в витрине мемориального комплекса Освенцима. \n- Через историю щенка немецкой овчарки, ставшего концлагерным зверем-убийцей в процессе дрессуры и манипуляций. \n- Через историю скрипки, которая вместе со своими владельцами проходит через все ужасы войны.\nПервая новелла киноальманаха \"Туфельки\" включена в коллекцию фильмов мемориала Яд Вашем (Израиль) наряду с картинами о холокосте Спилберга, Полански и Бениньи. Фильм становился лауреатом более чем 30 международных кинофорумов.\nПроизводством занимались киностудия \"Беларусьфильм\" (Белвидеоцентр), корпорация \"Русская Фильм Группа\" и кинокомпания Ark Pictures. \nФильм создан при финансовой поддержке Министерства культуры Российской Федерации. Министерства культуры Республики Беларусь и др. фондов\n\nРежиссер: Константин Фам\nСценарист: Константин Фам\nОператоры: Асен Сопов, Сергей Новиков (III), Отабек Джураев, Марек Гайчак, Джиора Бейач, Михаил Вихров, Фил Ли, Александр Алейников (II), Дэвид Страгмейстер\nКомпозитор: Егор Романенко\nПродюсеры: Константин Фам, Борис Минц, Алексей А. Петрухин, Юрий Игруша (сопрод.), Саша Кляйн (сопрод.), Ян Фишер Романовский (сопрод.)\n\nВ ролях: \nОксана Фандера, Филипп Янковский, Владимир Кошевой, Ленн Кудрявицки, Михаил Горевой, Маруся Зыкова, Анжелика Каширина, Вячеслав Чепурченко, Мария Кинг, Сергей Агафонов\nРежиссер: Константин Фам\n\nПроизводство: Корпорация «Русская Фильм Группа», БелВидеоцентр, Ark Pictures, Беларусьфильм",
+"desc": "- Через историю щенка немецкой овчарки, ставшего концлагерным зверем-убийцей в процессе дрессуры и манипуляций. \n- Через историю скрипки, которая вместе со своими владельцами проходит через все ужасы войны.\nПервая новелла киноальманаха \"Туфельки\" включена в коллекцию фильмов мемориала Яд Вашем (Израиль) наряду с картинами о холокосте Спилберга, Полански и Бениньи. Фильм становился лауреатом более чем 30 международных кинофорумов.\nПроизводством занимались киностудия \"Беларусьфильм\" (Белвидеоцентр), корпорация \"Русская Фильм Группа\" и кинокомпания Ark Pictures. \nФильм создан при финансовой поддержке Министерства культуры Российской Федерации. Министерства культуры Республики Беларусь и др. фондов\n\nРежиссер: Константин Фам\nСценарист: Константин Фам\nОператоры: Асен Сопов, Сергей Новиков (III), Отабек Джураев, Марек Гайчак, Джиора Бейач, Михаил Вихров, Фил Ли, Александр Алейников (II), Дэвид Страгмейстер\nКомпозитор: Егор Романенко\nПродюсеры: Константин Фам, Борис Минц, Алексей А. Петрухин, Юрий Игруша (сопрод.), Саша Кляйн (сопрод.), Ян Фишер Романовский (сопрод.)\n\nВ ролях: \nОксана Фандера, Филипп Янковский, Владимир Кошевой, Ленн Кудрявицки, Михаил Горевой, Маруся Зыкова, Анжелика Каширина, Вячеслав Чепурченко, Мария Кинг, Сергей Агафонов\nРежиссер: Константин Фам\n\nПроизводство: Корпорация «Русская Фильм Группа», БелВидеоцентр, Ark Pictures, Беларусьфильм",
 "id": "gdMiEGAd_jo",
 "img": "https://i.ytimg.com/vi/gdMiEGAd_jo/maxresdefault.jpg",
 "title": "СВИДЕТЕЛИ | Художественный фильм | Военная драма"
@@ -7492,6 +7492,56 @@
 }
 ],
 "UCB4BRxXp2TsMCe8kU29h3Qw": [
+{
+"blk": [
+"DE",
+"AT",
+"CH",
+"PL",
+"CZ"
+],
+"desc": "Брэд и Линдси, родные брат и сестра, которые давно забыли, что значит быть настоящей семьёй, отправляются в Шотландию в канун Рождества и погружаются в настоящее волшебство этого удивительного места.",
+"id": "mKE8sswL5w4",
+"img": "https://i.ytimg.com/vi/mKE8sswL5w4/maxresdefault.jpg",
+"title": "Рождество в Шотландии. Мелодрама. Фильм"
+},
+{
+"blk": [
+"RU"
+],
+"desc": "Все серии: https://www.youtube.com/playlist?list=PLhuA9d7RIOdZ0zn9vy6K3fwD5jeQUvMKe\n\nЛюдмила и Андрей – счастливая семейная пара. Они вместе уже 17 лет и воспитывают двоих прекрасных детей. Супруги только переехали в новый дом, о котором давно мечтали. Но однажды Андрей уезжает в командировку и пропадает без вести. Люда пытается найти мужа, обзванивает больницы, обивает пороги милиции, но все напрасно. Андрей исчез. Героиня пытается начать жизнь заново, ради детей. Два года Люда тянет лямку, надеясь, что муж вернется, отвергая ухаживания его лучшего друга Виктора. И чудо свершается – в соцсетях она видит объявление, где потерявший память Андрей ищет информацию о себе…",
+"id": "wMYu0W4-ams",
+"img": "https://i.ytimg.com/vi/wMYu0W4-ams/maxresdefault.jpg",
+"title": "Вспоминая тебя. Все Серии. Мелодрама. Лучшие сериалы"
+},
+{
+"blk": [
+"DE",
+"RU",
+"AT",
+"CH",
+"PL",
+"CZ",
+"UA"
+],
+"desc": "Октаву нет равных во вселенной: ведь он занимается рекламой! Это он решает, чего вам захочется завтра. Для него «человек - это такой же продукт, как и все остальные». Октав трудится в крупнейшем рекламном агентстве. У него полно денег, женщин и кокаина, но, тем не менее, его терзают сомнения. Две вещи в корне меняют жизнь Октава: роман с Софи, самой красивой сотрудницей агентства, и совещание в гигантском молочном концерне «Мадон» по поводу рекламного ролика. Октав срывается с катушек и решает взбунтоваться против системы, которая его породила, саботируя свою же рекламную кампанию.",
+"id": "79ZOSk6DsoU",
+"img": "https://i.ytimg.com/vi/79ZOSk6DsoU/maxresdefault.jpg",
+"title": "99 франков. Драмеди. Фильм"
+},
+{
+"blk": [
+"DE",
+"AT",
+"CH",
+"PL",
+"CZ"
+],
+"desc": "Все серии: https://www.youtube.com/playlist?list=PLhuA9d7RIOdbtoyrFvOypex9SMsEE6NYU\n\nМолодой парень Рик задолжал очень многим в городе, а вернуть долги не может. Тогда он решает внедриться в элитную тусовку, втереться в доверие к богатеньким девочкам и мальчикам, а потом просто всех ограбить. Однако события развиваются не так, как Рик рассчитывал, и он влюбляется в богатую наследницу. Грандиозные планы по ограблению приходится поставить на паузу.",
+"id": "PjMxhCcT61A",
+"img": "https://i.ytimg.com/vi/PjMxhCcT61A/maxresdefault.jpg",
+"title": "Двойная жизнь. Все Серии. Криминальная Драма. Лучшие сериалы"
+},
 {
 "blk": [
 "DE",
@@ -14531,106 +14581,6 @@
 "id": "Tlsczm1Qu5A",
 "img": "https://i.ytimg.com/vi/Tlsczm1Qu5A/maxresdefault.jpg",
 "title": "Форсаж. Полный вперёд! Боевик. Лучшие фильмы"
-},
-{
-"blk": [
-"DE",
-"AT",
-"CH",
-"PL",
-"CZ"
-],
-"desc": "Группа студентов приезжает в кемпинг «Белл Лейк», чтобы снять документалку на основе местной легенды о таинственном Хэнке — убийце с топором, который приходит за своей жертвой после того, как она позвонит в колокол. Решив проверить легенду, ребята звонят в колокол — и, естественно, появляется Хэнк со своим топором. Но Хэнк охотится вовсе не на беззащитных студентов, а преследует то, что охотится на них.",
-"id": "68NCf9GiGkE",
-"img": "https://i.ytimg.com/vi/68NCf9GiGkE/maxresdefault.jpg",
-"title": "Белл-Лейк. Озеро демонов. Ужасы. Лучшие фильмы"
-},
-{
-"blk": [],
-"desc": "Все серии: https://www.youtube.com/playlist?list=PLhuA9d7RIOdZsq0ogENZkuAHUlYS-iGhv\n\nКонец восьмидесятых годов. Подающая надежды советская шахматистка Ангелина Горегляд эмигрирует на Запад, где начинает писать странные романы, в которых её родственники, спустя годы обнаружат ключи к разгадке тайны исчезновения редких бриллиантов с совет-ской выставки. Тогда это громкое дело вёл следователь Шульгин, которому так и не удалось найти камни и преступников. И вот, спустя почти тридцать лет, один за другим начинают погибать фигуранты этого нераскрытого дела. Значит, кто-то возобновил поиски краденых сокровищ, и готов ради этого на всё. Убийцу надо остановить, и это придётся сделать Вере Горегляд - племяннице Ангелины вместе с тем самым следователем Шульгиным, которому это дело испортило жизнь. Они пускаются в опасное приключение, и в итоге, находят гораздо больше, чем планировали…",
-"id": "prvcgYw-Cnc",
-"img": "https://i.ytimg.com/vi/prvcgYw-Cnc/maxresdefault.jpg",
-"title": "Шахматная королева. Все Серии. Криминальный Детектив. Лучшие сериалы"
-},
-{
-"blk": [
-"DE",
-"AT",
-"CH",
-"PL",
-"CZ"
-],
-"desc": "После самоубийства мужа Со-хи узнаёт, что тот построил для них особняк с садом — именно такой, в каком она всегда мечтала жить. Женщина переезжает в пустующий дом, не подозревая, что это место хранит жуткую тайну.",
-"id": "ytUnpqXRqWM",
-"img": "https://i.ytimg.com/vi/ytUnpqXRqWM/maxresdefault.jpg",
-"title": "Астрал. Кошмар в «Спринг Гарден». Ужасы. Лучшие фильмы"
-},
-{
-"blk": [
-"DE",
-"RU",
-"AT",
-"CH",
-"PL",
-"CZ"
-],
-"desc": "Все серии: https://www.youtube.com/playlist?list=PLhuA9d7RIOdaSTc2Yua2vTntdYQGO8jsa\n\nТом Мэйси путешествует по миру в поисках золота. Документальный телехит о жажде богатства и вечных ценностях",
-"id": "CQc9IkSaFWI",
-"img": "https://i.ytimg.com/vi/CQc9IkSaFWI/maxresdefault.jpg",
-"title": "Золотая лихорадка. Все Серии. Документальный Проект. Лучшие сериалы"
-},
-{
-"blk": [
-"DE",
-"RU",
-"AT",
-"CH",
-"PL",
-"CZ"
-],
-"desc": "Все серии: https://www.youtube.com/playlist?list=PLhuA9d7RIOdarU7eJr8g6FaxfiCpjzZXE\n\nФильм рассказывает о команде храбрых пилотов Аляски, вынужденных приспосабливаться к экстремальным условиям. Каждая серия — это уникальная история одного полёта, снятая с разных точек зрения.",
-"id": "Oru1vL3aqeA",
-"img": "https://i.ytimg.com/vi/Oru1vL3aqeA/maxresdefault.jpg",
-"title": "Асы Аляски. Все Серии. Документальный Проект. Лучшие сериалы"
-},
-{
-"blk": [
-"DE",
-"AT",
-"CH",
-"PL",
-"CZ"
-],
-"desc": "Райан, повар-неудачник по уши в долгах, приезжает в Латинскую Америку по приглашению давнего товарища по кулинарной школе. Тот реализовался в профессии и временно проживает в шикарном доме, где через несколько дней должен пройти званый ужин для богатых гостей. Однажды утром Райан обнаруживает своего приятеля повесившимся и, увидев в этом возможность расплатиться с долгами, решает выдать себя за него.",
-"id": "GZxtEeOKRpk",
-"img": "https://i.ytimg.com/vi/GZxtEeOKRpk/maxresdefault.jpg",
-"title": "Криминальный шеф. Триллер. Лучшие фильмы"
-},
-{
-"blk": [
-"DE",
-"AT",
-"CH",
-"PL",
-"CZ"
-],
-"desc": "Отец Стеллы, агент секретного американского подразделения по изучению путешествий во времени, бесследно исчезает после проведения таинственного ритуала в Таиланде. Спустя тридцать лет Стелла получает от него сообщение по старенькому радио и узнает, что отец застрял в одной из временных петель. Стремясь во что бы то ни стало спасти его, Стелла с друзьями отправляются в увлекательное и опасное путешествие сквозь время и пространство. Их ждут сражения с ужасными монстрами, гигантскими кайдзю, враждебными пришельцами, а также самый настоящий конец света, который также придется предотвратить.",
-"id": "SyjOlh1wkwM",
-"img": "https://i.ytimg.com/vi/SyjOlh1wkwM/maxresdefault.jpg",
-"title": "Сверхъестественное. Разлом времени. Фантастика. Лучшие фильмы"
-},
-{
-"blk": [
-"DE",
-"AT",
-"CH",
-"PL",
-"CZ"
-],
-"desc": "Девятнадцатилетняя Ина получила в наследство незаконный бизнес отца и намерена создать лучшие условия для работающих на неё девушек. Вскоре Ина сталкивается с опасным миром криминального Макао, который проверит ее на прочность.",
-"id": "0r1e5Knw5FQ",
-"img": "https://i.ytimg.com/vi/0r1e5Knw5FQ/maxresdefault.jpg",
-"title": "Банды Макао. Боевик. Лучшие фильмы"
 }
 ],
 "UCEK3tT7DcfWGWJpNEDBdWog": [
@@ -20905,6 +20855,23 @@
 }
 ],
 "UCGkHFrwE8KEuOHPVsIOskAg": [
+{
+"blk": [
+"KZ",
+"RU",
+"CH",
+"PL",
+"CZ",
+"UA",
+"BY",
+"AM",
+"AZ"
+],
+"desc": "💙 Ganze Filme komplett auf Deutsch streamen - jetzt abonnieren: http://bit.ly/NetzkinoAbo\n📺 72 Tage in den Anden. Als die Suche nach ihrem abgestürzten Flugzeug eingestellt wird, müssen die Überlebenden selbst einen Weg aus den Bergen finden. ETHAN HAWKE („Der Club der toten Dichter“ & „Training Day“) spielt Nando Parrado in diesem Katastrophendrama nach der wahren Geschichte des Andenabsturzes von 1972.\n\nÜBERLEBEN! (1993)\nOriginaltitel: Alive\nMit: Ethan Hawke, Vincent Spano, Josh Hamilton, Bruce Ramsay\nRegie: Frank Marshall\nFSK: Freigegeben ab 12 Jahren\n\nINHALTSANGABE:\nAm Freitag, den 13. Oktober 1972, stürzt ein Flugzeug mit einem Team junger Rugby-Spieler aus Uruguay in den Anden ab. So beginnt eine der unglaublichsten Überlebensgeschichten - die heftige kontroverse Diskussionen auslöste.\nNur einige der Passagiere sterben beim Absturz, die meisten aber überleben. Acht Tage lang warten sie darauf, gerettet zu werden. Diese Hoffnung geben sie auf, als sie im Radio hören, dass die Suche nach ihnen aufgegeben wurde. Schnell sind ihre Essens- und Trinkvorräte aufgebraucht.\nUm in den Temperaturen unter Null überleben zu können, treffen die Überlebenden einen unfassbaren Entschluss. In dieser verzweifelten Situation machen sich drei der Jungen, Nando Parrado, Antonio Baldi und Roberto Canessa auf den Weg, um in den Bergen Hilfe zu finden...\n#Netzkino #ganzerFilm #WahreBegebenheiten\n\nCOPYRIGHT: \nDie Lizenz zur Veröffentlichung dieses Films auf YouTube wurde ordnungsgemäß erworben. \nBei Fragen wenden Sie sich bitte an: copyright.berlin@plaion.com \n\nPLAION PICTURES is a serious and legal video on demand company located in Berlin, Germany. We are holding proper license for all of our published movies. For any questions contact copyright.berlin@plaion.com\n\nHinweis nach Art. 50 Abs. 4 KI-VO: Vorschaubild mit Hilfe von KI generiert.\n\nFOLGE UNS!\n✘ TikTok - https://www.tiktok.com/@dein_filmtreff\n✘ Instagram - https://www.instagram.com/netzkinode/\n✘ Facebook - https://www.facebook.com/netzkino\n\nUNTERSTÜTZE NETZKINO\n✘ Du willst uns unterstützen und ein cooles Badge in den Kommentaren? Dann hier entlang https://www.youtube.com/channel/UCGkHFrwE8KEuOHPVsIOskAg/join\n✘ Unterstütze uns mit einem kleinen monatlichen Beitrag für mehr Filme und andere tolle Vorteile. Jetzt Netzkino Mitglied werden! https://www.youtube.com/channel/UCGkHFrwE8KEuOHPVsIOskAg/join\n\nNETZKINO WEBSITE & TRAILER\n✘ Viele weitere Filme zum kostenlosen Streamen auf: netzkino.de\n✘ Abonniere unseren Trailer-Kanal für die neusten Kinotrailer: http://bit.ly/NetzkinoTrailer\n✘ Keine Zeit für minutenlange Trailer? Dann genieße unser Kino in Kurzform auf NetzkinoClips: https://bit.ly/netzkino-clips\n\nUNSERE APPS\n✘ Android - http://bit.ly/Netzkino_AndroidApp\n✘ iOS - http://bit.ly/NetzkinoApple\n✘ Windows Phone - http://bit.ly/NetzkinoWindowsPhone\n✘ Amazon Kindle - http://bit.ly/NetzkinoAmazon\n\nNOCH MEHR FILME?\n► HD-Kino: http://bit.ly/NetzkinoHighDefinition\n► Actionfilme: http://bit.ly/NetzkinoAction\n► Komödien: http://bit.ly/NetzkinoKomoedie\n► Thriller: http://bit.ly/NetzkinoThriller\n► Alle Playlists: http://bit.ly/NetzkinoPlaylists",
+"id": "q-gwNotkv54",
+"img": "https://i.ytimg.com/vi/q-gwNotkv54/maxresdefault.jpg",
+"title": "Überleben! (FLUGZEUGABSTURZ IN DEN ANDEN 1972 | Film nach WAHREN BEGEBENHEITEN, ganzer Film Deutsch)"
+},
 {
 "blk": [
 "KZ",
@@ -34367,22 +34334,6 @@
 "id": "YFvftx0vHKk",
 "img": "https://i.ytimg.com/vi/YFvftx0vHKk/maxresdefault.jpg",
 "title": "Mut wächst nicht auf Bäumen (RÜHRENDER SPIELFILM auf Deutsch, Filme nach wahren Begebenheiten)"
-},
-{
-"blk": [
-"KZ",
-"RU",
-"PL",
-"CZ",
-"UA",
-"BY",
-"AM",
-"AZ"
-],
-"desc": "💙 Ganze Filme in voller Länge komplett auf Deutsch - jetzt abonnieren: http://bit.ly/NetzkinoAbo\n📺 Geschickt konstruierter und großartig gespielter Mystery-Thriller mit EWAN McGREGOR (\"Star Wars\" & \"Trainspotting\"), RYAN GOSLING (\"La La Land\" & \"Barbie\") & NAOMI WATTS (\"Mulholland Drive\") von Regisseur MARC FORSTER (\"Monstersball\", \"World War Z\" & \"Wenn Träume fliegen lernen\"): Ein Psychiater versucht, einen Patienten vom Selbstmord abzuhalten, während er selbst darum kämpft, den Bezug zur Realität nicht zu verlieren...\nSTAY (2005)\nOriginaltitel: Stay\nMit: Ewan McGregor, Naomi Watts, Ryan Gosling, BD Wong\nRegie: Marc Forster\nFSK: Freigegeben ab 16 Jahren\n\nINHALTSANGABE:\nDer New Yorker Psychiater Sam Foster übernimmt von einer erkrankten Kollegin den Fall des Kunststudenten Henry Letham. Dieser leidet nach einem Unfall an Amnesie, macht dafür jedoch wirre Vorhersagen, die sich aus mysteriösen Gründen bewahrheiten. Als Henry ankündigt, sich in drei Tagen an seinem 21.Geburtstag, exakt um Mitternacht das Leben zu nehmen, will Sam ihn unbedingt aufhalten. Bei seinen Nachforschungen in Henrys Umfeld entdeckt er eine Welt voller Widersprüche und Rätsel, die sein eigenes Leben und besonders die Beziehung zu Sams schöner Freundin Lila zu beeinflussen scheint. Sein Versuch, Henry zu retten, wird zum albtraumhaften Psychotrip, bei dem Traum, Realität und Wahnsinn verschwimmen und der Sam immer mehr an seiner eigenen Wahrnehmung zweifeln lässt...\n#ganzerFilm #EwanMcGregor #RyanGosling\n\nCOPYRIGHT: \nDie Lizenz zur Veröffentlichung dieses Films auf YouTube wurde ordnungsgemäß erworben. \nBei Fragen wenden Sie sich bitte an: copyright.berlin@plaion.com \n\nPLAION PICTURES is a serious and legal video on demand company located in Berlin, Germany. We are holding proper license for all of our published movies. For any questions contact copyright.berlin@plaion.com\n\nFOLGE UNS!\n✘ TikTok - https://www.tiktok.com/@netzkino_official\n✘ Instagram - https://www.instagram.com/netzkinode/\n✘ Facebook - https://www.facebook.com/netzkino\n\nUNTERSTÜTZE NETZKINO\n✘ Du willst uns unterstützen und ein cooles Badge in den Kommentaren? Dann hier entlang https://www.youtube.com/channel/UCGkHFrwE8KEuOHPVsIOskAg/join\n✘ Unterstütze uns mit einem kleinen monatlichen Beitrag für mehr Filme und andere tolle Vorteile. Jetzt Netzkino Mitglied werden! https://www.youtube.com/channel/UCGkHFrwE8KEuOHPVsIOskAg/join\n\nNETZKINO WEBSITE & TRAILER\n✘ Viele weitere Filme zum kostenlosen Streamen auf: netzkino.de\n✘ Abonniere unseren Trailer-Kanal für die neusten Kinotrailer: http://bit.ly/NetzkinoTrailer\n✘ Keine Zeit für minutenlange Trailer? Dann genieße unser Kino in Kurzform auf NetzkinoClips: https://bit.ly/netzkino-clips\n\nUNSERE APPS\n✘ Android - http://bit.ly/Netzkino_AndroidApp\n✘ iOS - http://bit.ly/NetzkinoApple\n✘ Windows Phone - http://bit.ly/NetzkinoWindowsPhone\n✘ Amazon Kindle - http://bit.ly/NetzkinoAmazon\n\nNOCH MEHR FILME?\n► HD-Kino: http://bit.ly/NetzkinoHighDefinition\n► Actionfilme: http://bit.ly/NetzkinoAction\n► Komödien: http://bit.ly/NetzkinoKomoedie\n► Thriller: http://bit.ly/NetzkinoThriller\n► Alle Playlists: http://bit.ly/NetzkinoPlaylists",
-"id": "qbN8zFK4iYQ",
-"img": "https://i.ytimg.com/vi/qbN8zFK4iYQ/maxresdefault.jpg",
-"title": "Stay (MYSTERY THRILLER mit RYAN GOSLING & EWAN McGREGOR Filme Deutsch komplett, Mystery ganzer Film)"
 }
 ],
 "UCHS2LM1n3f5cyL-ebgkqyLw": [
@@ -45607,102 +45558,30 @@
 "id": "nL-WO70mdo0",
 "img": "https://i.ytimg.com/vi/nL-WO70mdo0/maxresdefault.jpg",
 "title": "Весёлая карусель - Выпуск 44 - Союзмультфильм 2016 HD"
-},
-{
-"blk": [],
-"desc": "Подпишись 👉 https://www.youtube.com/channel/UCHS2LM1n3f5cyL-ebgkqyLw?sub_confirmation=1 👈 Продолжение доброго мультика Простоквашино - Сборник - все 6 серий. Смотрите новую серию каждый месяц 10 числа.\nПодпишись, не пропусти новые серии «Простоквашино»  ►https://goo.gl/7BqBqE\n\n0:09 Возвращение в Простоквашино Часть 1\n6:13 Возвращение в Простоквашино Часть 2\n12:18 Сезон Дождей\n18:17 Диета Матроскина\n24:22 Шарик Хочет Телефон\n30:27 Чудовище Из Простоквашино  \n\nВсе серии \"Возвращение в Простоквашино\" (2018) ► https://goo.gl/4wrxqs\n\nГод выпуска: 2018 \n\nВ Простоквашино затянулись дожди. Ферма Матроскина снова под угрозой – коровы приуныли и не хотят давать молоко. Шарик предлагает их развеселить, только ничего не работает, пока… \nПока простоквашинская ферма не превращается в Карибы! В этом старым друзьям помогает новый жилец – грызун Тама-Тама.\n\nРоли озвучивают Антон Табаков, Гарик Сукачев, Иван Охлобыстин, Юлия Меньшова и другие.\n\nРежиссер: Евгения Жиркова \nАвторы сценария: Максим Кучин, Тимофей Куц\nКомпозитор: Федор Чистяков\n\n🌍Следите за нами  в социальных сетях\n🔹https://vk.com/soyuzmultfilm\n🔹https://ok.ru/soyuzmultfilm\n🔹https://m.facebook.com/soyuzmultfilm\n🔹https://www.instagram.com/soyuzmultfi...\n\n#Союзмультфильм #мультфильмы #мультики #РоссийскиеМультики #Простоквашино #Простоквашно2018",
-"id": "f8mNb1dYUNU",
-"img": "https://i.ytimg.com/vi/f8mNb1dYUNU/maxresdefault.jpg",
-"title": "Новое Простоквашино ВСЕ серии подряд - Сборник - Союзмультфильм 2018"
-},
-{
-"blk": [
-"KZ",
-"RU",
-"BY",
-"AM",
-"AZ"
-],
-"desc": "Подпишись 👉 https://www.youtube.com/channel/UCHS2LM1n3f5cyL-ebgkqyLw?sub_confirmation=1 👈 Весёлая карусель - Выпуск 43 - Союзмультфильм 2016 Подписаться на канал Союзмультфильм ► https://goo.gl/7BqBqE\n\nВсе выпуски Веселая Карусель подряд►https://goo.gl/GTYi2j\n\n0:28 Злой Калдун\nИроничная сказка Сергея Седова про злого, завистливого и жадного колдуна, чье злодейство только поначалу вредит героям, а в конце помогает им стать счастливыми. \nрежиссер и художник: Александра Лукина\n\n3:46 Очень Вежливая История\nФильм на стихи Вадима Левина рассказывает про удивительную особенность британцев: невозмутимую учтивость при любых жизненных обстоятельствах. \nрежиссер и художник: Мария Быстрова\n\n7:37: Корова Мечтала\nВ музыкальном фильме рассказывается о корове и божьей коровке, которым захотелось поменяться местами. Однако оказалось, что все-таки лучше оставаться тем, кто ты есть. \nрежиссер: Сергей Ромашкин\nхудожник: Саша Павлова\n\n9:57 Медведь и Бабочка\nЗабавная короткая история о дружбе медведя и бабочки. Они играют целыми днями, но учёная птица, соседка медведя, не одобряет их игры. \nрежиссер и художник: Алексей Алексеев\n\nГод выпуска: 2016\n\n🌍Следите за нами  в социальных сетях\n🔹https://vk.com/soyuzmultfilm\n🔹https://ok.ru/soyuzmultfilm\n🔹https://m.facebook.com/soyuzmultfilm\n🔹https://www.instagram.com/soyuzmultfilm.official/\n\n#Союзмультфильм #мультфильмы #мультики #российскиемультики",
-"id": "0Cn9As7RvgU",
-"img": "https://i.ytimg.com/vi/0Cn9As7RvgU/maxresdefault.jpg",
-"title": "Весёлая карусель - Выпуск 43 - Союзмультфильм 2016"
-},
-{
-"blk": [],
-"desc": "Подпишись 👉 https://www.youtube.com/channel/UCHS2LM1n3f5cyL-ebgkqyLw?sub_confirmation=1 👈 Новое Простоквашино 6 серия - Чудовище из Простоквашино.\nПодписаться на канал ►https://goo.gl/7BqBqE  ◄  ..... ЗДЕСЬ ВСЕ НОВЫЕ СЕРИИ\n\n\"Возвращение в Простоквашино\" (2018) все серии подряд ► https://goo.gl/4wrxqs\n\nКраткое содержание 6-й серии:\nВ местно газете опубликовано объявление о розыске опасного животного, отдалённо напоминающего Таму-Таму, за информацию о месте нахождения которого объявлено вознаграждение. Почтальон Печкин не может упустить такую возможность и начинает розыск. Кто же такая Тама-Тама на самом деле...?\n\nРоли озвучивают Антон Табаков, Гарик Сукачев, Иван Охлобыстин, Юлия Меньшова и другие.\n\nГод выпуска: 2018\n\n🌍Следите за нами  в социальных сетях\n🔹https://vk.com/soyuzmultfilm\n🔹https://ok.ru/soyuzmultfilm\n🔹https://facebook.com/soyuzmultfilm\n🔹https://www.instagram.com/soyuzmultfilm.official/\n\n#Союзмультфильм #мультфильмы #мультики #российскиемультики #простоквашино",
-"id": "nDOD4Psk7JE",
-"img": "https://i.ytimg.com/vi/nDOD4Psk7JE/maxresdefault.jpg",
-"title": "Новое ПРОСТОКВАШИНО 2018 - 6 серия - Чудовище из Простоквашино - Союзмультфильм 2018"
-},
-{
-"blk": [
-"KZ",
-"RU",
-"BY",
-"AM",
-"AZ"
-],
-"desc": "Подпишись 👉 https://www.youtube.com/channel/UCHS2LM1n3f5cyL-ebgkqyLw?sub_confirmation=1 👈 Весёлая карусель - Выпуск 41 - Союзмультфильм 2015 Подписаться на канал Союзмультфильм ► https://goo.gl/7BqBqE\n\nВсе выпуски Веселая Карусель подряд►https://goo.gl/GTYi2j\n\n0:26 СЕМЬ КОШЕК\nБабушке Свете очень повезло: у нее есть галоши, косынка в горошек и семь талантливых кошек! Замечательный мультфильм о приключениях бабушки Светы и ее семи талантливых кошек снял не менее талантливый режиссер Руслан Синкевич по стихотворению и песне Любаши. Мяу-мяу!\n\n3:26 ПРО КОМАРОВА\nСложно жить, когда денег нет, а еще сложнее, когда они есть: вдруг их кто-нибудь украдет? Бедный-бедный Комаров! Он все время боится, что его деньги украдут. Что делать? Ответ – в мультфильме Павла Носерева «Про Комарова».\n\n8:34 НЕПОСЛУШНЫЕ\nАх, как тяжело бывает мамам справиться с непослушными детьми! Подушка засунута в аквариум, кот – в стеклянную банку, в комнате беспорядок... Что делать маме? Хоть из дома уходи! Жизненный мультфильм с хорошим концом от режиссера Юлии Милехиной.\n\n\nГод выпуска: 2015\n\n🌍Следите за нами  в социальных сетях\n🔹https://vk.com/soyuzmultfilm\n🔹https://ok.ru/soyuzmultfilm\n🔹https://m.facebook.com/soyuzmultfilm\n🔹https://www.instagram.com/soyuzmultfilm.official/\n\n#Союзмультфильм #мультфильмы #мультики #российскиемультики",
-"id": "RrsnVlFUdcA",
-"img": "https://i.ytimg.com/vi/RrsnVlFUdcA/maxresdefault.jpg",
-"title": "Весёлая карусель - Выпуск 41 - Союзмультфильм 2015"
-},
-{
-"blk": [],
-"desc": "Подпишись 👉 https://www.youtube.com/channel/UCHS2LM1n3f5cyL-ebgkqyLw?sub_confirmation=1 👈 Первый советский мультфильм  - \"В Африке жарко\", выпущенный киностудией тогда носившей название \"Союздетмультфильм\" в 1936 году.\nПодписаться на канал ►https://goo.gl/7BqBqE\n\nРежиссеры: Дмитрий Бабиченко, Александр Беляков\nСценарист: Сергей Михалков\nХудожники-постановщики: Дмитрий Бабиченко, Александр Беляков\nАниматоры: Борис Дежкин, В. Купер, Ламис Бредис, Э. Вальдман, Фаина Епифанова, Григорий Козлов, Борис Титов\n\nГод выпуска:1936\n\n\nВ Африке выдалось особенно жаркое лето, звери — от крокодилов с бегемотами до обезьян — изнывают в отсутствии тени, прохлады и, конечно, мороженого. Тогда одна из мартышек отправляется в смелую экспедицию к Северному полюсу. И возвращается оттуда в компании моржа, который помогает довезти целый ящик ледяного эскимо. Животные тут же выстраиваются в разномастную очередь за угощением. А потом дружно провожают моржа домой, с африканскими подарками — экзотическими кокосами, ананасами и бананами.\n\n\n🌍Следите за нами  в социальных сетях\n🔹https://vk.com/soyuzmultfilm\n🔹https://ok.ru/soyuzmultfilm\n🔹https://m.facebook.com/soyuzmultfilm\n🔹https://www.instagram.com/soyuzmultfilm.official/\n\n#Союзмультфильм #мультфильмы #мультики #российскиемультики",
-"id": "IeuWcQ5uCWo",
-"img": "https://i.ytimg.com/vi/IeuWcQ5uCWo/sddefault.jpg",
-"title": "В Африке жарко  - Первый мультфильм, выпущенный на студии Союзмультфильм, 1936 г."
-},
-{
-"blk": [
-"KZ",
-"RU",
-"BY",
-"AM",
-"AZ"
-],
-"desc": "Подпишись 👉 https://www.youtube.com/channel/UCHS2LM1n3f5cyL-ebgkqyLw?sub_confirmation=1 👈 «Весёлая карусель» — советский и российский детский мультипликационный журнал. Выпуск 40, 2015 г.\nПодписаться на канал ►https://goo.gl/7BqBqE\n\n0:21 Большой Друг: \nСлон дружит с паучком. Наверное, это смешная дружба, но в тот момент, когда Слон попадает в беду, оказывается, что большой друг может быть самого маленького роста.\n\n2:31 Плохие Слова: \nВ музыкальном фильме Татьяны Ильиной совсем нет слов: ни хороших, ни плохих. Но ведь и без слов понятно, что когда ты говоришь что-то нехорошее, мир меняется к худшему. А когда произносишь добрые и ласковые слова, все вокруг расцветает на глазах.\n\n6:13  Лягушенция: \nМузыкальный мультфильм о дружбе старушенции и лягушенции. Как однажды на прогулке одна старушенция повтречала зеленую лягушенцию, и как они сразу понравились другу другу.\n\n9:40 Джек-Простак: \nДве параллельные истории, казалось бы, несовместимых героев, деревенского простачка и дочери богатого эсквайра, в итоге сходятся в одну и заканчиваются… Впрочем, чем они заканчиваются, лучше увидеть своими глазами.\n\nКаждая серия мультжурнала состоит из двух-четырёх кратких сюжетов, основанных большей частью на сказках, стихах и песнях, которые стали популярными именно благодаря этому журналу.\n\n🌍Следите за нами  в социальных сетях\n🔹https://vk.com/soyuzmultfilm\n🔹https://ok.ru/soyuzmultfilm\n🔹https://m.facebook.com/soyuzmultfilm\n🔹https://www.instagram.com/soyuzmultfilm.official/\n\n#Союзмультфильм #мультфильмы #мультики #российскиемультики #весёлаякарусель #2014",
-"id": "nMCxlm7SdOc",
-"img": "https://i.ytimg.com/vi/nMCxlm7SdOc/maxresdefault.jpg",
-"title": "Весёлая карусель - Выпуск 40 - Союзмультфильм 2015"
-},
-{
-"blk": [
-"KZ",
-"RU",
-"BY",
-"AM",
-"AZ"
-],
-"desc": "Подпишись 👉 https://www.youtube.com/channel/UCHS2LM1n3f5cyL-ebgkqyLw?sub_confirmation=1 👈 Подписаться на канал Союзмультфильм ► https://goo.gl/7BqBqE\n\nПрекрасный и очень добрый мультфильм режиссера и художника - постановщика Андрея Кузнецова о том, как мальчику Кани из племени датогов удалось договориться с большим и сильным львом Симбой о том, что львы не станут охотиться на скот датогов, а датоги не будут охотиться на львов.\n\nГод выпуска: 2017\n\n🌍Следите за нами  в социальных сетях\n🔹https://vk.com/soyuzmultfilm\n🔹https://ok.ru/soyuzmultfilm\n🔹https://m.facebook.com/soyuzmultfilm\n🔹https://www.instagram.com/soyuzmultfilm.official/\n\n#Союзмультфильм #мультфильмы #мультики #российскиемультики",
-"id": "RaSxvc5fXFc",
-"img": "https://i.ytimg.com/vi/RaSxvc5fXFc/maxresdefault.jpg",
-"title": "Кани и Симба - новый добрый мультик от студии Союзмультфильм 2017"
-},
-{
-"blk": [
-"KZ",
-"RU",
-"BY",
-"AM",
-"AZ"
-],
-"desc": "Подпишись 👉 https://www.youtube.com/channel/UCHS2LM1n3f5cyL-ebgkqyLw?sub_confirmation=1 👈 Новые приключения попугая Кеши. 2 серии подряд.\nПодписаться на канал Союзмультфильм ► https://goo.gl/7BqBqE\n\nПервый мультфильм – продолжение легендарной серии о приключениях хорошего и доброго, но немного капризного, сварливого и хвастливого попугая. На этот раз Кеша со своим другом Вовкой отправляются на рыбалку, где Кеше совсем, ну совсем не везет, что абсолютно не мешает ему хвастаться прекрасным уловом перед соседями по двору. Прэлестно, просто прэлестно.\n\nВо втором мультфильме из цикла «Новые приключения попугая Кеши» Кеша – совершенно неожиданно для соседей по двору и даже для самого себя – оказывается настоящим героем, помогает милиционерам поймать бандитов и получает медаль за храбрость.\n\nГод выпуска: 2005\n\n\n🌍Следите за нами  в социальных сетях\n🔹https://vk.com/soyuzmultfilm\n🔹https://ok.ru/soyuzmultfilm\n🔹https://m.facebook.com/soyuzmultfilm\n🔹https://www.instagram.com/soyuzmultfilm.official/\n\n#Союзмультфильм #мультфильмы #мультики #российскиемультики",
-"id": "TRnMrCFwkLM",
-"img": "https://i.ytimg.com/vi/TRnMrCFwkLM/sddefault.jpg",
-"title": "Приключения попугая Кеши - Продолжение 2005г. -  Кеша рыболов и Мужество Кеши - Союзмультфильм  2005"
-},
-{
-"blk": [],
-"desc": "Подпишись 👉 https://www.youtube.com/channel/UCHS2LM1n3f5cyL-ebgkqyLw?sub_confirmation=1 👈 Продолжение доброго мультика Простоквашино - Сборник - все 5 серий. Смотрите новую серию каждый месяц 10 числа.\nПодпишись, не пропусти новые серии «Простоквашино»  ►https://goo.gl/7BqBqE\n\n\nСмотрите новую 6-ю серию нового Простоквашино 2018 \"Чудовище из Простоквашино\" ►https://www.youtube.com/watch?v=nDOD4Psk7JE\n\nВсе серии \"Возвращение в Простоквашино\" (2018) ► https://goo.gl/4wrxqs\n\nГод выпуска: 2018 \n\nВ Простоквашино затянулись дожди. Ферма Матроскина снова под угрозой – коровы приуныли и не хотят давать молоко. Шарик предлагает их развеселить, только ничего не работает, пока… \nПока простоквашинская ферма не превращается в Карибы! В этом старым друзьям помогает новый жилец – грызун Тама-Тама.\n\nРоли озвучивают Антон Табаков, Гарик Сукачев, Иван Охлобыстин, Юлия Меньшова и другие.\n\nРежиссер: Евгения Жиркова \nАвторы сценария: Максим Кучин, Тимофей Куц\nКомпозитор: Федор Чистяков\n\n🌍Следите за нами  в социальных сетях\n🔹https://vk.com/soyuzmultfilm\n🔹https://ok.ru/soyuzmultfilm\n🔹https://facebook.com/soyuzmultfilm\n🔹https://www.instagram.com/soyuzmultfilm.official/\n🔹https://www.instagram.com/sharrrik/\n🛍️Товары с героями любимых мультфильмов ►https://goo.gl/BUqEps\n\n#Союзмультфильм #мультфильмы #мультики #РоссийскиеМультики #Простоквашино #Простоквашно2018",
-"id": "dRgc7fX7RlA",
-"img": "https://i.ytimg.com/vi/dRgc7fX7RlA/maxresdefault.jpg",
-"title": "Новое Простоквашино - Все Новые Серии - Сборник - Союзмультфильм 2018"
 }
 ],
 "UCNclt7O1bO7hz8Mari68neg": [
+{
+"blk": [],
+"desc": "Setz dich zu Peppa Wutz und Baby Evie an den Tisch, während die Familie ein leckeres Weihnachtsessen mit festlichen Kuchen und süßen Leckereien genießt! Erlebe stundenlang fröhliche Zeichentrickgeschichten auf dem offiziellen Peppa-Wutz-Kanal.\n\n🇩🇪 Peppa Wutz – Der offizielle YouTube-Kanal 🐷\nDer offizielle Peppa Wutz YouTube-Kanal ist ein sicherer Ort für Kinder, um ihre liebsten Peppa-Clips und -Folgen zu sehen – mit Compilations, saisonalen Specials und exklusiven Videos. Peppa sorgt für eine kinderfreundliche Umgebung mit altersgerechten Inhalten, sodass Eltern ganz entspannt sein können. 🐽\nAbonnieren Sie hier 💗 https://bit.ly/3NOYT5X\nHier findest du Clips und ganze Folgen, in denen Peppa mit ihren Freunden spielt, Mama Wutz und Papa Wutz Geschichten erzählen, und Schorsch sowie Baby-Schwester Evie Pig mit dabei sind. Von Liedern und Reimen bis zu Abenteuern wie Weihnachten, Halloween und lustigem Spielzeugspaß – Peppa bringt den Alltag von Kindern auf unterhaltsame und lehrreiche Weise zum Leben! 🌟\n#PeppaWutz #PeppaDeutsch #PeppaPigDeutsch",
+"id": "4xgiCjAfNiY",
+"img": "https://i.ytimg.com/vi/4xgiCjAfNiY/maxresdefault.jpg",
+"title": "Peppa-Wutz 🎄 Das Weihnachtsessen! ❄️ Festliche Leckereien | Ganze Folgen"
+},
+{
+"blk": [],
+"desc": "Verbreite Weihnachtsfreude mit Peppa Wutz und ihren Freunden an fröhlichen Feiertagen voller Lachen und Überraschungen! Schau stundenlang ganze Folgen in 4K auf dem offiziellen Peppa-Wutz-Kanal.\n\n🇩🇪 Peppa Wutz – Der offizielle YouTube-Kanal 🐷\nDer offizielle Peppa Wutz YouTube-Kanal ist ein sicherer Ort für Kinder, um ihre liebsten Peppa-Clips und -Folgen zu sehen – mit Compilations, saisonalen Specials und exklusiven Videos. Peppa sorgt für eine kinderfreundliche Umgebung mit altersgerechten Inhalten, sodass Eltern ganz entspannt sein können. 🐽\nAbonnieren Sie hier 💗 https://bit.ly/3NOYT5X\nHier findest du Clips und ganze Folgen, in denen Peppa mit ihren Freunden spielt, Mama Wutz und Papa Wutz Geschichten erzählen, und Schorsch sowie Baby-Schwester Evie Pig mit dabei sind. Von Liedern und Reimen bis zu Abenteuern wie Weihnachten, Halloween und lustigem Spielzeugspaß – Peppa bringt den Alltag von Kindern auf unterhaltsame und lehrreiche Weise zum Leben! 🌟\n#PeppaWutz #PeppaDeutsch #PeppaPigDeutsch",
+"id": "9ixAV8vT5Qg",
+"img": "https://i.ytimg.com/vi/9ixAV8vT5Qg/maxresdefault.jpg",
+"title": "Peppa-Wutz 🎄 Fröhliche Feiertage! ❄️ Lachen & Überraschungen | Ganze Folgen"
+},
+{
+"blk": [],
+"desc": "Peppa Wutz und ihre Familie besuchen die Weihnachts-Eiswelt, ein interaktives Museumserlebnis über die rauen, gefrorenen Lebensräume unseres Planeten Erde! ❄️ Dort baut Peppa ein riesiges, eisiges Schneehaus! 🏠\n\n🇩🇪 Peppa Wutz – Der offizielle YouTube-Kanal 🐷\nDer offizielle Peppa Wutz YouTube-Kanal ist ein sicherer Ort für Kinder, um ihre liebsten Peppa-Clips und -Folgen zu sehen – mit Compilations, saisonalen Specials und exklusiven Videos. Peppa sorgt für eine kinderfreundliche Umgebung mit altersgerechten Inhalten, sodass Eltern ganz entspannt sein können. 🐽\n\nAbonnieren Sie hier 💗 https://bit.ly/3NOYT5X\n\nHier findest du Clips und ganze Folgen, in denen Peppa mit ihren Freunden spielt, Mama Wutz und Papa Wutz Geschichten erzählen, und Schorsch sowie Baby-Schwester Evie Pig mit dabei sind. Von Liedern und Reimen bis zu Abenteuern wie Weihnachten, Halloween und lustigem Spielzeugspaß – Peppa bringt den Alltag von Kindern auf unterhaltsame und lehrreiche Weise zum Leben! 🌟\n\n#PeppaWutz #PeppaDeutsch #PeppaPigDeutsch",
+"id": "vORMsi7FaNQ",
+"img": "https://i.ytimg.com/vi/vORMsi7FaNQ/maxresdefault.jpg",
+"title": "Peppa Wutz baut ein RIESIGES Schneehaus! ❄️ | Eiswelt! | Peppa-Wutz-Geschichten Neue Folgen"
+},
 {
 "blk": [],
 "desc": "Feiere ein funkelndes Weihnachten mit Baby Evie, die mit Peppa Wutz und Schorsch jede Menge Festspaß hat! Schau stundenlang ganze Folgen in 4K auf dem offiziellen Peppa-Wutz-Kanal.\n\n🇩🇪 Peppa Wutz – Der offizielle YouTube-Kanal 🐷\nDer offizielle Peppa Wutz YouTube-Kanal ist ein sicherer Ort für Kinder, um ihre liebsten Peppa-Clips und -Folgen zu sehen – mit Compilations, saisonalen Specials und exklusiven Videos. Peppa sorgt für eine kinderfreundliche Umgebung mit altersgerechten Inhalten, sodass Eltern ganz entspannt sein können. 🐽\nAbonnieren Sie hier 💗 https://bit.ly/3NOYT5X\nHier findest du Clips und ganze Folgen, in denen Peppa mit ihren Freunden spielt, Mama Wutz und Papa Wutz Geschichten erzählen, und Schorsch sowie Baby-Schwester Evie Pig mit dabei sind. Von Liedern und Reimen bis zu Abenteuern wie Weihnachten, Halloween und lustigem Spielzeugspaß – Peppa bringt den Alltag von Kindern auf unterhaltsame und lehrreiche Weise zum Leben! 🌟\n#PeppaWutz #PeppaDeutsch #PeppaPigDeutsch",
@@ -45863,13 +45742,6 @@
 "id": "1bgA4D2zyZc",
 "img": "https://i.ytimg.com/vi/1bgA4D2zyZc/maxresdefault.jpg",
 "title": "Peppa-Wutz 🎄 Zauber am Heiligabend! ❄️ Festliche Gutenachtgeschichten | Ganze Folgen"
-},
-{
-"blk": [],
-"desc": "Teile das Feiertagsglück mit Peppa Wutz, Schorsch und Baby Evie, wenn die Weihnachtsfreude die ganze Familie erfüllt! Schau stundenlang ganze Folgen in 4K auf dem offiziellen Peppa-Wutz-Kanal.\n\n🇩🇪 Peppa Wutz – Der offizielle YouTube-Kanal 🐷\nDer offizielle Peppa Wutz YouTube-Kanal ist ein sicherer Ort für Kinder, um ihre liebsten Peppa-Clips und -Folgen zu sehen – mit Compilations, saisonalen Specials und exklusiven Videos. Peppa sorgt für eine kinderfreundliche Umgebung mit altersgerechten Inhalten, sodass Eltern ganz entspannt sein können. 🐽\nAbonnieren Sie hier 💗 https://bit.ly/3NOYT5X\nHier findest du Clips und ganze Folgen, in denen Peppa mit ihren Freunden spielt, Mama Wutz und Papa Wutz Geschichten erzählen, und Schorsch sowie Baby-Schwester Evie Pig mit dabei sind. Von Liedern und Reimen bis zu Abenteuern wie Weihnachten, Halloween und lustigem Spielzeugspaß – Peppa bringt den Alltag von Kindern auf unterhaltsame und lehrreiche Weise zum Leben! 🌟\n#PeppaWutz #PeppaDeutsch #PeppaPigDeutsch",
-"id": "fD8_dnmL6jw",
-"img": "https://i.ytimg.com/vi/fD8_dnmL6jw/maxresdefault.jpg",
-"title": "Peppa-Wutz 🎄 Feiertagsglück! ❄️ Weihnachtsfreude für die ganze Familie | Ganze Folgen"
 },
 {
 "blk": [],
@@ -51391,6 +51263,13 @@
 }
 ],
 "UCSJKvyZVC0FLiyvo3LeEllg": [
+{
+"blk": [],
+"desc": "Жаңа, қызықты, танымдық видеоларды өткізіп алмас үшін https://www.youtube.com/@balapantv  сілтемесі арқылы өтіп арнамызға жазылыңыз. \n\nЖелаяқ\nhttps://www.youtube.com/playlist?list=PLm8b4TrIR2AeITm04DyyM6DYySKlx_Ffo\n\nТоқты мен Серке. 1-2-маусым\nhttps://youtu.be/WdAuVF2Fl0g\n\nПингвин оқиғалары\nhttps://youtu.be/nviT2Fqa470\n\nКөңілді отбасы. Күлдір-бүлдір\nhttps://www.youtube.com/playlist?list=PLm8b4TrIR2Afz6WZOXE_JcxzmIocmU4ZF\n\nАқжелкен\nhttps://youtu.be/3rHv6E8A5Ec\n\nВундеркинд бала\nhttps://www.youtube.com/playlist?list=PLm8b4TrIR2AfCWGX0krduQFMxMPc1EJzJ",
+"id": "I75T7V3AZEM",
+"img": "https://i.ytimg.com/vi/I75T7V3AZEM/maxresdefault.jpg",
+"title": "Әліппе мен Санамақ. 21 -бөлім. Саяхат"
+},
 {
 "blk": [],
 "desc": "Жаңа, қызықты, танымдық видеоларды өткізіп алмас үшін https://www.youtube.com/@balapantv  сілтемесі арқылы өтіп арнамызға жазылыңыз. \n\nЖелаяқ\nhttps://www.youtube.com/playlist?list=PLm8b4TrIR2AeITm04DyyM6DYySKlx_Ffo\n\nТоқты мен Серке. 1-2-маусым\nhttps://youtu.be/WdAuVF2Fl0g\n\nПингвин оқиғалары\nhttps://youtu.be/nviT2Fqa470\n\nКөңілді отбасы. Күлдір-бүлдір\nhttps://www.youtube.com/playlist?list=PLm8b4TrIR2Afz6WZOXE_JcxzmIocmU4ZF\n\nАқжелкен\nhttps://youtu.be/3rHv6E8A5Ec\n\nВундеркинд бала\nhttps://www.youtube.com/playlist?list=PLm8b4TrIR2AfCWGX0krduQFMxMPc1EJzJ",
@@ -60374,13 +60253,6 @@
 "id": "Kq8WXhpQfmQ",
 "img": "https://i.ytimg.com/vi/Kq8WXhpQfmQ/maxresdefault.jpg",
 "title": "Гипер бала. 18-бөлім"
-},
-{
-"blk": [],
-"desc": "Жаңа, қызықты, танымдық видеоларды өткізіп алмас үшін https://www.youtube.com/@balapantv  сілтемесі арқылы өтіп арнамызға жазылыңыз. \n\nЖелаяқ\nhttps://www.youtube.com/playlist?list=PLm8b4TrIR2AeITm04DyyM6DYySKlx_Ffo\n\nТоқты мен Серке. 1-2-маусым\nhttps://youtu.be/WdAuVF2Fl0g\n\nПингвин оқиғалары\nhttps://youtu.be/nviT2Fqa470\n\nКөңілді отбасы. Күлдір-бүлдір\nhttps://www.youtube.com/playlist?list=PLm8b4TrIR2Afz6WZOXE_JcxzmIocmU4ZF\n\nАқжелкен\nhttps://youtu.be/3rHv6E8A5Ec\n\nВундеркинд бала\nhttps://www.youtube.com/playlist?list=PLm8b4TrIR2AfCWGX0krduQFMxMPc1EJzJ",
-"id": "VZQ4xCP-s0g",
-"img": "https://i.ytimg.com/vi/VZQ4xCP-s0g/maxresdefault.jpg",
-"title": "Арни. Ретроавтокөліктер музейі"
 }
 ],
 "UCVFYikepF-avelvuIaQ_lHA": [
@@ -67549,16 +67421,41 @@
 "id": "kbxwSxhJvQ0",
 "img": "https://i.ytimg.com/vi/kbxwSxhJvQ0/maxresdefault.jpg",
 "title": "«ЖАЛҒАН ӨМІР». Телехикая. 10-бөлім"
-},
-{
-"blk": [],
-"desc": "#ЖалғанӨмір #ҚазақшаКино #Сериал #Телехикая #күтуші #отбасы #ЖалғызбастыӘке  #Қазақстан #ҰлттықАрна #QazaqstanTV\n\nШұғыл ақпараттар: https://t.me/+epGbOLbwf240Mzg6\n\nҚазақстан - https://qazaqstan.tv/\nFacebook - https://www.facebook.com/qazaqstantv\nVK - https://vk.com/qazaqstan_tv\nTwitter - https://twitter.com/qazaqstantv\nInstagram - https://www.instagram.com/qazaqstantv/\nTelegram - https://t.me/+epGbOLbwf240Mzg6\nWhatsApp - https://whatsapp.com/channel/0029VaCG0oEATRSnG6vY0T0s\n\nQazaqstan TV мобильді қосымшаны жүктеп алыңыз:\nhttps://qazaqstan.tv/app",
-"id": "Ew5RZwdxIGU",
-"img": "https://i.ytimg.com/vi/Ew5RZwdxIGU/maxresdefault.jpg",
-"title": "«ЖАЛҒАН ӨМІР». Телехикая. 9-бөлім"
 }
 ],
 "UCh4JH8axA_jUjB8YoRnm0cg": [
+{
+"blk": [
+"KZ",
+"RU",
+"PL",
+"CZ",
+"UA",
+"BY",
+"AM",
+"AZ"
+],
+"desc": "*GANZER FILM - Turbulente Weihnachtskomödie mit David Hasselhoff voller Humor und festlicher Überraschungen*\n\n🔌⚡\n(Anzeige) Jetzt Strompreise vergleichen und Geld sparen:\nhttps://www.c24n.de/Z0ER92R\n\nDen Spielfilm „The Christmas Planner“ kostenlos und in voller Länge auf Moviedome schauen.\n\n*So bewerten Filmfans* „The Christmas Planner“:\nIMDb: *5,1* von 10\n\n*Die Handlung von „The Christmas Planner“*\nWeihnachten steht vor der Tür, doch für die vielbeschäftigten Eheleute Maya (Caroline Rhea) und Jack Fletcher (Barclay Hope) ist von besinnlicher Stimmung keine Spur. Zwischen beruflichem Stress, drei Kindern und den Vorbereitungen für ein großes Familienfest bleibt kaum Zeit für Weihnachtsfreude. Zu allem Überfluss hat Maya auch noch einen wichtigen Geschäftspartner eingeladen, den sie unbedingt beeindrucken möchte. Kurzerhand engagiert die Familie den professionellen Weihnachtsplaner Owen (David Hasselhoff), der das perfekte Fest organisieren soll. Doch mit seinen ungewöhnlichen Methoden und seiner überschwänglichen Begeisterung bringt Owen den ohnehin turbulenten Familienalltag gehörig durcheinander. Ob aus dem Weihnachtschaos am Ende doch noch ein unvergessliches Fest wird?\n\n►Mehr ganze Filme auf Moviedome entdecken! http://bit.ly/MoviedomeAbo\nJetzt den ganzen Spielfilm „The Christmas Planner“ kostenlos als ganzen Film auf deutsch\nsehen.\n\n►Abonniere Moviedome für ganze Filme auf YouTube: https://bit.ly/MoviedomeAbo\n►Mehr kostenlose HD Filme ►www.moviedome.de\n\n\n#Moviedome #ganzerFilm #Weihnachtsfilm #FilmeKostenlos #MoviedomeFilm\n\nRegie: John Bradshaw\nLaufzeit: 92 Minuten\nFSK: 0\nErstveröffentlichung: 2012\n\n\n*Die Handlung und Szenen von „The Christmas Planner“*\nWeihnachten steht vor der Tür, doch für die vielbeschäftigten Eheleute Maya (Caroline Rhea) und Jack Fletcher (Barclay Hope) ist von besinnlicher Stimmung keine Spur. Zwischen beruflichem Stress, drei Kindern und den Vorbereitungen für ein großes Familienfest bleibt kaum Zeit für Weihnachtsfreude. Zu allem Überfluss hat Maya auch noch einen wichtigen Geschäftspartner eingeladen, den sie unbedingt beeindrucken möchte. Kurzerhand engagiert die Familie den professionellen Weihnachtsplaner Owen (David Hasselhoff), der das perfekte Fest organisieren soll. Doch mit seinen ungewöhnlichen Methoden und seiner überschwänglichen Begeisterung bringt Owen den ohnehin turbulenten Familienalltag gehörig durcheinander. Ob aus dem Weihnachtschaos am Ende doch noch ein unvergessliches Fest wird?\n\nJetzt ganze Filme bei #Moviedome anschauen\nFinde Movies in ganzer Länge diverser Genres bei Moviedome. Ob Action, Komödien,\nKinderfilme oder Thriller - finde Deinen Lieblingsfilm hier. Jetzt Film und Trailer kostenlos\nauf deutsch schauen.\n\nGanzer Film auf deutsch\nJetzt den Spielfilm „The Christmas Planner“ in voller Länge auf deutsch ansehen.\n\nHinweis nach Art. 50 Abs. 4 KI-VO: Vorschaubild mit Hilfe von KI generiert.",
+"id": "VrH4_OcwySQ",
+"img": "https://i.ytimg.com/vi/VrH4_OcwySQ/maxresdefault.jpg",
+"title": "The Christmas Planner - David Hasselhoff in einem superlustigen Weihnachtsfilm! - Ganzer Film"
+},
+{
+"blk": [
+"KZ",
+"RU",
+"PL",
+"CZ",
+"UA",
+"BY",
+"AM",
+"AZ"
+],
+"desc": "*GANZER FILM - Romantische Weihnachtskomödie voller Liebe, Hoffnung und festlicher Überraschungen*\n\n🔌⚡\n(Anzeige) Jetzt Strompreise vergleichen und Geld sparen:\nhttps://www.c24n.de/Z0ER92R\n\nDen Spielfilm „Alles was Du Dir zu Weihnachten wünschst“ kostenlos und in voller Länge auf Moviedome schauen.\n\n*So bewerten Filmfans* „Alles was Du Dir zu Weihnachten wünschst“:\nIMDb: *4,8* von 10\n\n*Die Handlung von „Alles was Du Dir zu Weihnachten wünschst“*\nIn der kleinen Stadt Forest City dreht sich alles um Weihnachten und die berühmte Weihnachtsschmuckfabrik Aikens Decorations. Die ehrgeizige Buchhalterin Noelle (Monica Keena) träumt jedoch von einer Karriere in New York. Als der Firmeninhaber stirbt und Gerüchte über eine drohende Schließung aufkommen, steht plötzlich die Zukunft der gesamten Stadt auf dem Spiel. Gleichzeitig taucht der charmante und geheimnisvolle Justin (Tobias Mehler) auf, der Noelles Leben gehörig durcheinanderbringt. Während sie versucht, das Unternehmen und die Arbeitsplätze ihrer Freunde zu retten, kommt sie Justin immer näher. Doch zwischen ihren großen Karriereplänen und ihren wachsenden Gefühlen muss Noelle herausfinden, was sie sich zu Weihnachten wirklich wünscht.\n\n►Mehr ganze Filme auf Moviedome entdecken! http://bit.ly/MoviedomeAbo\nJetzt den ganzen Spielfilm „Alles was Du Dir zu Weihnachten wünschst“ kostenlos als ganzen Film auf deutsch\nsehen.\n\n►Abonniere Moviedome für ganze Filme auf YouTube: https://bit.ly/MoviedomeAbo\n►Mehr kostenlose HD Filme ►www.moviedome.de\n\n\n#Moviedome #ganzerFilm #Weihnachtsfilm #FilmeKostenlos #MoviedomeFilm\n\nRegie: Ron Oliver\nLaufzeit: 91 Minuten\nFSK: 0\nErstveröffentlichung: 2006\n\n\n*Die Handlung und Szenen von „Alles was Du Dir zu Weihnachten wünschst“*\nIn der kleinen Stadt Forest City dreht sich alles um Weihnachten und die berühmte Weihnachtsschmuckfabrik Aikens Decorations. Die ehrgeizige Buchhalterin Noelle (Monica Keena) träumt jedoch von einer Karriere in New York. Als der Firmeninhaber stirbt und Gerüchte über eine drohende Schließung aufkommen, steht plötzlich die Zukunft der gesamten Stadt auf dem Spiel. Gleichzeitig taucht der charmante und geheimnisvolle Justin (Tobias Mehler) auf, der Noelles Leben gehörig durcheinanderbringt. Während sie versucht, das Unternehmen und die Arbeitsplätze ihrer Freunde zu retten, kommt sie Justin immer näher. Doch zwischen ihren großen Karriereplänen und ihren wachsenden Gefühlen muss Noelle herausfinden, was sie sich zu Weihnachten wirklich wünscht.\n\nJetzt ganze Filme bei #Moviedome anschauen\nFinde Movies in ganzer Länge diverser Genres bei Moviedome. Ob Action, Komödien,\nKinderfilme oder Thriller - finde Deinen Lieblingsfilm hier. Jetzt Film und Trailer kostenlos\nauf deutsch schauen.\n\nGanzer Film auf deutsch\nJetzt den Spielfilm „Alles was Du Dir zu Weihnachten wünschst“ in voller Länge auf deutsch ansehen.\n\nHinweis nach Art. 50 Abs. 4 KI-VO: Vorschaubild mit Hilfe von KI generiert.",
+"id": "N_m9H4YfEgk",
+"img": "https://i.ytimg.com/vi/N_m9H4YfEgk/maxresdefault.jpg",
+"title": "Alles was Du Dir zu Weihnachten wünschst - Der perfekte Weihnachtsfilm für heute - Ganzer Film"
+},
 {
 "blk": [
 "KZ",
@@ -88220,6 +88117,13 @@
 ],
 "UCuVLD6cK7q-AjU7x6AhojBw": [
 {
+"blk": [],
+"desc": "Catfish Christmas | Tony Todd | Romantic Comedy Thriller Movie | Free Movie\n\nA woman meets a handsome football player while online dating, only to learn things might not be as they appear.\n\nIf you devoured the online-dating twists of Love Hard and the emotional gut-punch of Purple Hearts, this film cranks the tension even higher, turning every flirty DM and “perfect match” into a ticking time bomb you can’t look away from. Hit play now on The Vault before someone spoils the secrets, because once the truth behind this too-good-to-be-true football fantasy starts to unravel, you’ll be gasping, rewinding, and side‑eyeing every profile in your feed.\n\n#TheVault #FullMovie #FreeMovie #RomanticComedy #HolidayRomance #OnlineDating #FootballLoveStory #FeelGoodMovie #FullMovieInEnglish #RomComFans #ChristmasLoveStory\n\nWelcome to The Vault, your gateway to a world of unforgettable movies from every genre imaginable. From pulse-pounding thrillers to heartwarming dramas, epic adventures, spine-chilling horrors, and timeless classics, The Vault brings together a curated selection that guarantees something for every viewer. Dive into cinema’s best-kept secrets and iconic masterpieces, all stored in one place for true movie lovers. Unlock endless entertainment with The Vault, where each film is a story worth discovering.  \n\nDon’t miss out on our ever-growing collection! Make sure to subscribe and ring the bell so you’re always in the know when we release new titles. Be part of The Vault community and enjoy fresh cinematic experiences from the comfort of home.  \n\nAt The Vault, we take pride in presenting movies that are fully and legally licensed. Every film in our collection is secured through authorized partnerships, ensuring the best quality and respect for the creators and the industry.",
+"id": "lQePvzHFYpg",
+"img": "https://i.ytimg.com/vi/lQePvzHFYpg/maxresdefault.jpg",
+"title": "Catfish Christmas | Tony Todd | Romantic Comedy Thriller Movie | Free Movie"
+},
+{
 "blk": [
 "DE",
 "RU",
@@ -90266,6 +90170,13 @@
 }
 ],
 "UCxh_TkSralaVxmsLNYCXeoQ": [
+{
+"blk": [],
+"desc": "На буксире под названием \"Циклон\" необычный экипаж – только 4 девушки (Люба: роль Марии Шиманской, Оля: роль Светланы Пенкиной, Валя: роль Галины Веневитиновой и Галя: роль Елены Тонунц ). Возможно, об этом никто никогда не узнал бы, но на \"Циклон\" посылают журналиста-практиканта Евгения (роль Андрея Градова). Для лучшего познания действительности его определяют коком на это судно.\n\n«Берегите женщин» — двухсерийный художественный телевизионный цветной фильм, снятый в 1981 году «Одесской киностудией» режиссёрами Александром Полынниковым и Виктором Макаровым. Впервые показан по Центральному телевидению в октябре 1981 года.\n\nСъёмочная группа:\nАвторы сценария: Анатолий Козак и Виктор Макаров;\nРежиссёры-постановщики: Виктор Макаров и Александр Полынников;\nОператоры-постановщики: Александр Полынников и Аркадий Повзнер;\nХудожник-постановщик — Владимир Шинкевич;\nКомпозитор — Юрий Антонов;\nТексты песен: Леонида Фадеева, Ильи Резника, О. Жукова, Михаила Танича;\nРежиссёр — В. Зайцева;\nМонтажёр — Валентина Олейник;\n\nВ ролях:\nАндрей Градов — Женя (Евгений Константинович) Масловский, студент-дипломник, будущий журналист, проходит практику на буксире коком;\nМарина Шиманская — Люба, капитан буксира «Циклон»;\nСветлана Пенкина — Оля, боцман буксира «Циклон», дочь дяди Вовы, возлюбленная Вадима;\nГалина Веневитинова — Валя, механик-моторист буксира «Циклон», дочь Игоря; Константиновича и Валерии Степановны, возлюбленная Костика (в титрах Венивитинова)\nЕлена Тонунц — Галя, матрос и комсорг команды буксира «Циклон», дочь Айвазова, возлюбленная Сергея (в титрах Елена Кокалевская);\nЮрий Захаренков — Вадим Рябоконь, возлюбленный Оли, сварщик судоремонтного завода, руководитель и ударник ансамбля «Девятый вал»;\nИгорь Скляр — Костик (Константин) Опрятин, возлюбленный Вали, инженер судоремонтного завода и бас-гитарист ансамбля «Девятый вал»;\nАльгис Арлаускас — Сергей Варновский, возлюбленный Гали, инженер судоремонтного завода, бас-гитарист и клавишник ансамбля «Девятый вал»;\nСемён Крупник — Николай Николаевич, отец Любы;\nЮрий Медведев — дядя Вова (Владимир Николаевич), заведующий продскладом Портофлота, отец Оли;\nИгорь Ефимов — Игорь Константинович, инженер судоремонтного завода, муж Валерии Степановны, отец Вали;\nЕлена Козелькова — Валерия Степановна, начальник Портофлота, жена Игоря Констановича, мать Вали;\nГиви Тохадзе — Гиви Максимович Айвазов, заместитель начальника Портофлота, отец Гали (озвучивает Леонид Каневский);\nЮрий Кузьменко — Назар Остапенко, комсомольский активист Портофлота;\nВячеслав Иванов — Слава Блиничкин, бывший клавишник ансамбля «Девятый вал» с «Альбатроса»;\nВиталий Лищук — секретарь комитета комсомола (в титрах Виталий Лещук).\n\nМузыка:\nВ фильме звучат песни, написанные композитором Юрием Антоновым в исполнении автора и популярной в те годы рок-группы «Аракс»:\nБерегите женщин (слова Леонида Фадеева);\nВсему своё время (слова Ильи Резника);\nДвадцать лет спустя (слова Леонида Фадеева);\nМоре (слова Леонида Фадеева);\nЖизнь (слова Олега Жукова);\nЯ вспоминаю (слова Леонида Фадеева);\nРадуга (слова Леонида Фадеева);\nНе забывай (слова Михаила Танича);\nВо время фильма песни со сцены «поют» разные люди, но все — голосом Юрия Антонова, за исключением «Радуги», которую исполняет Сергей Беликов.\n\nПомощь Украине — https://u24.gov.ua\n\nТелеграм-канал «Одесской киностудии» — https://t.me/odesafilmstudio\n\n#БерегитеЖенщин #АлександрПолынников #ЮрийАнтонов",
+"id": "TlmQPRVtim8",
+"img": "https://i.ytimg.com/vi/TlmQPRVtim8/maxresdefault.jpg",
+"title": "«Берегите женщин» (1981) 1 серия"
+},
 {
 "blk": [],
 "desc": "«Незнайка с нашего двора» — двухсерийный музыкальный детский телефильм снят режиссёрами Игорем Апасяном, Ириной Яковлевой (Тарковской) на Одесской киностудии в 1983 году. Премьера состоялась 2 мая 1984 года. \n\nРежиссеры - Игорь Апасян, Ирина Яковлева, Ирина Тарковская.\nСценаристы - Инна Веткина, Юрий Волович.\nОператор - Юрий Пустовой.\nКомпозитор - Марк Минков.\nХудожник - Александр Ганелин.",
